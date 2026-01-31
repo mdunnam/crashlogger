@@ -1,0 +1,183 @@
+==========================================
+   EMERGENCY STABILIZATION STEPS
+==========================================
+Date: January 27, 2026 9:32 PM
+Latest Crash: 0x0000007E (just now)
+
+YOUR PROBLEM: AMD Ryzen 9 9950X + X870E + DDR5 INSTABILITY
+NOT defective RAM - this is a PLATFORM ISSUE
+
+==========================================
+DO THIS RIGHT NOW (IN ORDER)
+==========================================
+
+STEP 1: ENTER BIOS AND LOWER RAM SPEED
+==========================================
+Your RAM is trying to run at 4800MHz - the system CAN'T handle it.
+
+1. Restart computer
+2. Press DELETE key repeatedly during boot
+3. Enter BIOS/UEFI Setup
+4. Look for these settings:
+
+   AI TWEAKER or EXTREME TWEAKER section:
+   
+   Option A (Safest):
+   - Find "EXPO" or "D.O.C.P" setting
+   - SET IT TO: DISABLED
+   - This will run RAM at JEDEC default (probably 4800MHz)
+   
+   Option B (If Option A doesn't help):
+   - Find "Memory Frequency" 
+   - Manually set to: 4000MHz or 3800MHz
+   - Set "Memory Timing Mode" to AUTO
+   
+   Option C (Most aggressive - if still crashing):
+   - Set Memory Frequency to: 3200MHz
+   - This is VERY slow but will be stable
+
+5. Save and Exit (F10)
+6. Let system boot
+
+EXPECTED RESULT: Crashes should STOP or reduce dramatically
+
+==========================================
+STEP 2: UPDATE BIOS (CRITICAL!)
+==========================================
+Current BIOS: 1805 (Nov 26, 2025)
+You need: Latest BIOS for X870E HERO
+
+1. Go to: https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-hero-model/helpdesk_bios/
+2. Download LATEST BIOS version (likely 2xxx or higher)
+3. Save to USB drive (FAT32 format)
+4. Restart → Enter BIOS → Use ASUS EZ Flash utility
+5. Select BIOS file from USB
+6. Let it update (DON'T turn off power!)
+7. Restart
+
+WHY: Ryzen 9000 series (your 9950X) had MAJOR memory stability issues
+     ASUS has released multiple BIOS updates to fix DDR5 compatibility
+     Your Nov 2025 BIOS is too old
+
+==========================================
+STEP 3: CHECK THESE BIOS SETTINGS
+==========================================
+After BIOS update, verify these settings:
+
+Memory Settings:
+- EXPO Profile: Try Profile 1 (after BIOS update)
+- Memory Frequency: 4800MHz (if stable after BIOS update)
+- DRAM Voltage: AUTO (let motherboard set it)
+- SOC Voltage: AUTO
+- VDDIO Voltage: AUTO
+
+CPU Settings:
+- CPU Core Ratio: AUTO
+- Precision Boost Overdrive (PBO): DISABLED (for testing)
+- Curve Optimizer: DISABLED (for testing)
+
+Power Settings:
+- AMD CBS → NBIO Common Options → SMU Common Options:
+  - CPPC: Auto or Enabled
+  - CPPC Preferred Cores: Enabled
+
+==========================================
+STEP 4: IF STILL CRASHING AFTER ABOVE
+==========================================
+
+Then it's one of these:
+
+1. MOTHERBOARD MEMORY CONTROLLER DEFECT
+   - X870E chipset issue
+   - RMA the motherboard to ASUS
+
+2. CPU MEMORY CONTROLLER DEFECT  
+   - Ryzen 9 9950X defect
+   - RMA to AMD/retailer
+
+3. POWER SUPPLY ISSUE
+   - PSU can't deliver clean power
+   - Test with different PSU
+
+4. RARE: Both RAM sticks are defective batch
+   - RMA to Kingston AGAIN
+   - Demand different batch/date code
+
+==========================================
+TEMPORARY WORKAROUND (If can't fix now)
+==========================================
+
+If you need to work right now:
+
+1. Boot into SAFE MODE
+   - Settings → Recovery → Restart now
+   - Troubleshoot → Advanced → Startup Settings → Restart
+   - Press F4 for Safe Mode
+   
+2. Safe Mode loads minimal drivers = more stable
+3. Use this for critical work until you fix BIOS/RAM speed
+
+==========================================
+WHY THIS ISN'T THE RAM YOU REPLACED
+==========================================
+
+Evidence:
+- Kingston sent you RMA replacement = tested RAM
+- Crashes started IMMEDIATELY with new RAM
+- Not one pattern - multiple bugchecks (0x0000000a, 0x0000003b, 0x0000001e, 0x00000139, 0x0000007e)
+- Fresh Windows install = no software corruption
+- RAM is running at 3600MHz (slower than rated 4800MHz) = system already unstable
+
+This is your MOTHERBOARD or CPU not being able to handle:
+- High-speed DDR5 (4800MHz)
+- High capacity (96GB total)
+- New platform (X870E + Ryzen 9000)
+
+AMD Ryzen 9000 series had DOCUMENTED issues with DDR5 at launch.
+BIOS updates from Sept-Dec 2025 fixed most of them.
+Your BIOS (Nov 26) might be in the "bad window."
+
+==========================================
+MOST LIKELY FIX
+==========================================
+
+1. Update BIOS to latest (Jan 2026 version)
+2. Enable EXPO after BIOS update
+3. System should be stable at 4800MHz
+
+If not stable even after latest BIOS:
+→ RMA the MOTHERBOARD (memory controller defect)
+
+==========================================
+CHECK THESE RESOURCES
+==========================================
+
+1. ASUS ROG Crosshair X870E Hero BIOS page:
+   https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-hero-model/helpdesk_bios/
+
+2. AMD Ryzen 9000 Memory Issues (search Reddit):
+   r/Amd - "9950X memory stability"
+   r/overclocking - "X870E DDR5 issues"
+
+3. Check if others have same issue:
+   - Search: "ROG Crosshair X870E Hero DDR5 4800 crash"
+   - Search: "Ryzen 9 9950X memory instability"
+
+==========================================
+YOUR NEXT STEPS (RIGHT NOW)
+==========================================
+
+[ ] Step 1: Reboot → Enter BIOS → DISABLE EXPO → Save
+[ ] Step 2: Test system for 1 hour - does it crash?
+[ ] Step 3: If stable, crashes were from RAM speed too high
+[ ] Step 4: Download latest BIOS from ASUS website
+[ ] Step 5: Update BIOS via EZ Flash
+[ ] Step 6: After BIOS update, try enabling EXPO again
+[ ] Step 7: Test for 24 hours
+[ ] Step 8: If still crashing → RMA motherboard
+
+DO STEP 1 NOW - Don't use your PC until you lower RAM speed!
+
+Last Updated: 2026-01-27 21:32:00
+Status: EMERGENCY - SYSTEM UNSTABLE
+Priority: FIX BIOS/RAM SETTINGS IMMEDIATELY

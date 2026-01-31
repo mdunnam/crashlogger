@@ -1,0 +1,3123 @@
+﻿{
+    "RunningServices":  [
+                            {
+                                "Name":  "AdobeUpdateService",
+                                "DisplayName":  "AdobeUpdateService",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AMD Crash Defender Service",
+                                "DisplayName":  "AMD Crash Defender Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AMD External Events Utility",
+                                "DisplayName":  "AMD External Events Utility",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AmdAppCompatSvc",
+                                "DisplayName":  "AMD Application Compatibility Database Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AmdPpkgSvc",
+                                "DisplayName":  "AMD Provisioning Packages Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AppIDSvc",
+                                "DisplayName":  "Application Identity",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Appinfo",
+                                "DisplayName":  "Application Information",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AppXSvc",
+                                "DisplayName":  "AppX Deployment Service (AppXSVC)",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AsusUpdateCheck",
+                                "DisplayName":  "AsusUpdateCheck",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AudioEndpointBuilder",
+                                "DisplayName":  "Windows Audio Endpoint Builder",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Audiosrv",
+                                "DisplayName":  "Windows Audio",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "BFE",
+                                "DisplayName":  "Base Filtering Engine",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "BITS",
+                                "DisplayName":  "Background Intelligent Transfer Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "BrokerInfrastructure",
+                                "DisplayName":  "Background Tasks Infrastructure Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "camsvc",
+                                "DisplayName":  "Capability Access Manager Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "cbdhsvc_68c220",
+                                "DisplayName":  "Clipboard User Service_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CDPSvc",
+                                "DisplayName":  "Connected Devices Platform Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CDPUserSvc_68c220",
+                                "DisplayName":  "Connected Devices Platform User Service_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "chromoting",
+                                "DisplayName":  "Chrome Remote Desktop Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "ClipSVC",
+                                "DisplayName":  "Client License Service (ClipSVC)",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CoreMessagingRegistrar",
+                                "DisplayName":  "CoreMessaging",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CryptSvc",
+                                "DisplayName":  "Cryptographic Services",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DcomLaunch",
+                                "DisplayName":  "DCOM Server Process Launcher",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DeviceAssociationService",
+                                "DisplayName":  "Device Association Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Dhcp",
+                                "DisplayName":  "DHCP Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DiagTrack",
+                                "DisplayName":  "Connected User Experiences and Telemetry",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DispBrokerDesktopSvc",
+                                "DisplayName":  "Display Policy Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Dnscache",
+                                "DisplayName":  "DNS Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DoSvc",
+                                "DisplayName":  "Delivery Optimization",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DPS",
+                                "DisplayName":  "Diagnostic Policy Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DusmSvc",
+                                "DisplayName":  "Data Usage",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "EventLog",
+                                "DisplayName":  "Windows Event Log",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "EventSystem",
+                                "DisplayName":  "COM+ Event System",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "FontCache",
+                                "DisplayName":  "Windows Font Cache Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "gpsvc",
+                                "DisplayName":  "Group Policy Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "hidserv",
+                                "DisplayName":  "Human Interface Device Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "HoudiniLicenseServer",
+                                "DisplayName":  "HoudiniLicenseServer",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "HoudiniServer",
+                                "DisplayName":  "HoudiniServer",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "HvHost",
+                                "DisplayName":  "HV Host Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "InventorySvc",
+                                "DisplayName":  "Inventory and Compatibility Appraisal service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "iphlpsvc",
+                                "DisplayName":  "IP Helper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "KeyIso",
+                                "DisplayName":  "CNG Key Isolation",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LanmanServer",
+                                "DisplayName":  "Server",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LanmanWorkstation",
+                                "DisplayName":  "Workstation",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "lfsvc",
+                                "DisplayName":  "Geolocation Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LicenseManager",
+                                "DisplayName":  "Windows License Manager Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "lmhosts",
+                                "DisplayName":  "TCP/IP NetBIOS Helper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "logi_lamparray_service",
+                                "DisplayName":  "Logitech LampArray Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LSM",
+                                "DisplayName":  "Local Session Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Maxon Install Helper",
+                                "DisplayName":  "Maxon Install Helper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "MDCoreSvc",
+                                "DisplayName":  "Microsoft Defender Core Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "mpssvc",
+                                "DisplayName":  "Windows Defender Firewall",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "MTKBTSVC",
+                                "DisplayName":  "MTKBTSVC",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NcbService",
+                                "DisplayName":  "Network Connection Broker",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "netprofm",
+                                "DisplayName":  "Network List Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NgcCtnrSvc",
+                                "DisplayName":  "Microsoft Passport Container",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NgcSvc",
+                                "DisplayName":  "Microsoft Passport",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "nsi",
+                                "DisplayName":  "Network Store Interface Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NvContainerLocalSystem",
+                                "DisplayName":  "NVIDIA LocalSystem Container",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NVDisplay.ContainerLocalSystem",
+                                "DisplayName":  "NVIDIA Display Container LS",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "OneSyncSvc_68c220",
+                                "DisplayName":  "Sync Host_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "PcaSvc",
+                                "DisplayName":  "Program Compatibility Assistant Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "PenService_68c220",
+                                "DisplayName":  "PenService_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "PlugPlay",
+                                "DisplayName":  "Plug and Play",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Power",
+                                "DisplayName":  "Power",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "ProfSvc",
+                                "DisplayName":  "User Profile Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Red Giant Service",
+                                "DisplayName":  "Red Giant Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RmSvc",
+                                "DisplayName":  "Radio Management Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RpcEptMapper",
+                                "DisplayName":  "RPC Endpoint Mapper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RpcSs",
+                                "DisplayName":  "Remote Procedure Call (RPC)",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RtkAudioUniversalService",
+                                "DisplayName":  "Realtek Audio Universal Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SamSs",
+                                "DisplayName":  "Security Accounts Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Schedule",
+                                "DisplayName":  "Task Scheduler",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "seclogon",
+                                "DisplayName":  "Secondary Logon",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SecurityHealthService",
+                                "DisplayName":  "Windows Security Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SENS",
+                                "DisplayName":  "System Event Notification Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "ShellHWDetection",
+                                "DisplayName":  "Shell Hardware Detection",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "smphost",
+                                "DisplayName":  "Microsoft Storage Spaces SMP",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Spooler",
+                                "DisplayName":  "Print Spooler",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SSDPSRV",
+                                "DisplayName":  "SSDP Discovery",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "StateRepository",
+                                "DisplayName":  "State Repository Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Steam Client Service",
+                                "DisplayName":  "Steam Client Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "StorSvc",
+                                "DisplayName":  "Storage Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SysMain",
+                                "DisplayName":  "SysMain",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SystemEventsBroker",
+                                "DisplayName":  "System Events Broker",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TextInputManagementService",
+                                "DisplayName":  "Text Input Management Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Themes",
+                                "DisplayName":  "Themes",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TimeBrokerSvc",
+                                "DisplayName":  "Time Broker",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TokenBroker",
+                                "DisplayName":  "Web Account Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TrkWks",
+                                "DisplayName":  "Distributed Link Tracking Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "UdkUserSvc_68c220",
+                                "DisplayName":  "Udk User Service_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "UserManager",
+                                "DisplayName":  "User Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "UsoSvc",
+                                "DisplayName":  "Update Orchestrator Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "VaultSvc",
+                                "DisplayName":  "Credential Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Wcmsvc",
+                                "DisplayName":  "Windows Connection Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WdiSystemHost",
+                                "DisplayName":  "Diagnostic System Host",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WdNisSvc",
+                                "DisplayName":  "Microsoft Defender Antivirus Network Inspection Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "webthreatdefusersvc_68c220",
+                                "DisplayName":  "Web Threat Defense User Service_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "whesvc",
+                                "DisplayName":  "Windows Health and Optimized Experiences",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WinDefend",
+                                "DisplayName":  "Microsoft Defender Antivirus Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WinHttpAutoProxySvc",
+                                "DisplayName":  "WinHTTP Web Proxy Auto-Discovery Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Winmgmt",
+                                "DisplayName":  "Windows Management Instrumentation",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WireGuardManager",
+                                "DisplayName":  "WireGuard Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WlanSvc",
+                                "DisplayName":  "WLAN AutoConfig",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "wlidsvc",
+                                "DisplayName":  "Microsoft Account Sign-in Assistant",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WpnService",
+                                "DisplayName":  "Windows Push Notifications System Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WpnUserService_68c220",
+                                "DisplayName":  "Windows Push Notifications User Service_68c220",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WSAIFabricSvc",
+                                "DisplayName":  "WSAIFabricSvc",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "wscsvc",
+                                "DisplayName":  "Security Center",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WSearch",
+                                "DisplayName":  "Windows Search",
+                                "Status":  4
+                            }
+                        ],
+    "TopProcesses":  [
+                         {
+                             "Name":  "dwm",
+                             "Id":  2392,
+                             "MemoryMB":  1215.87,
+                             "CPUPercent":  25.55
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  2340,
+                             "MemoryMB":  783.19,
+                             "CPUPercent":  12.06
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  9696,
+                             "MemoryMB":  773.23,
+                             "CPUPercent":  16.11
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  6332,
+                             "MemoryMB":  743.74,
+                             "CPUPercent":  13.69
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  34112,
+                             "MemoryMB":  717.11,
+                             "CPUPercent":  11.31
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  34288,
+                             "MemoryMB":  656.02,
+                             "CPUPercent":  7.97
+                         },
+                         {
+                             "Name":  "explorer",
+                             "Id":  9504,
+                             "MemoryMB":  616.86,
+                             "CPUPercent":  23.62
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  22628,
+                             "MemoryMB":  460.61,
+                             "CPUPercent":  39.14
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  21672,
+                             "MemoryMB":  429.93,
+                             "CPUPercent":  12.16
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  31364,
+                             "MemoryMB":  402.64,
+                             "CPUPercent":  18.91
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  33712,
+                             "MemoryMB":  396.84,
+                             "CPUPercent":  7.41
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  20248,
+                             "MemoryMB":  375.7,
+                             "CPUPercent":  3.75
+                         },
+                         {
+                             "Name":  "EpicWebHelper",
+                             "Id":  22672,
+                             "MemoryMB":  375.65,
+                             "CPUPercent":  5.44
+                         },
+                         {
+                             "Name":  "Secure System",
+                             "Id":  428,
+                             "MemoryMB":  334.98,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "MsMpEng",
+                             "Id":  5372,
+                             "MemoryMB":  324.36,
+                             "CPUPercent":  56.55
+                         },
+                         {
+                             "Name":  "Creative Cloud UI Helper",
+                             "Id":  27820,
+                             "MemoryMB":  323.16,
+                             "CPUPercent":  13.12
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  31448,
+                             "MemoryMB":  310.63,
+                             "CPUPercent":  18.19
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  31400,
+                             "MemoryMB":  309.54,
+                             "CPUPercent":  18.39
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  25300,
+                             "MemoryMB":  283.37,
+                             "CPUPercent":  5.42
+                         },
+                         {
+                             "Name":  "EpicGamesLauncher",
+                             "Id":  18128,
+                             "MemoryMB":  275.2,
+                             "CPUPercent":  10.78
+                         },
+                         {
+                             "Name":  "OneDrive",
+                             "Id":  10120,
+                             "MemoryMB":  267,
+                             "CPUPercent":  5.64
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  17108,
+                             "MemoryMB":  265.92,
+                             "CPUPercent":  7.91
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  13560,
+                             "MemoryMB":  190.57,
+                             "CPUPercent":  9.02
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  33600,
+                             "MemoryMB":  186.87,
+                             "CPUPercent":  4.28
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  32164,
+                             "MemoryMB":  172.42,
+                             "CPUPercent":  1.53
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  17804,
+                             "MemoryMB":  169.11,
+                             "CPUPercent":  4.36
+                         },
+                         {
+                             "Name":  "Adobe Desktop Service",
+                             "Id":  27912,
+                             "MemoryMB":  167.88,
+                             "CPUPercent":  9.97
+                         },
+                         {
+                             "Name":  "StartMenuExperienceHost",
+                             "Id":  10496,
+                             "MemoryMB":  166.41,
+                             "CPUPercent":  1.77
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  13516,
+                             "MemoryMB":  160.83,
+                             "CPUPercent":  1.53
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  17404,
+                             "MemoryMB":  152.72,
+                             "CPUPercent":  3.05
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  22076,
+                             "MemoryMB":  151.3,
+                             "CPUPercent":  6.38
+                         },
+                         {
+                             "Name":  "SearchHost",
+                             "Id":  12308,
+                             "MemoryMB":  148.63,
+                             "CPUPercent":  1.72
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  13388,
+                             "MemoryMB":  147.4,
+                             "CPUPercent":  13.75
+                         },
+                         {
+                             "Name":  "M365Copilot",
+                             "Id":  23824,
+                             "MemoryMB":  144.96,
+                             "CPUPercent":  1.45
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  22392,
+                             "MemoryMB":  137.01,
+                             "CPUPercent":  5.84
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  32340,
+                             "MemoryMB":  134.46,
+                             "CPUPercent":  0.62
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  20272,
+                             "MemoryMB":  129.64,
+                             "CPUPercent":  2.02
+                         },
+                         {
+                             "Name":  "Creative Cloud",
+                             "Id":  27140,
+                             "MemoryMB":  127.67,
+                             "CPUPercent":  8.38
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  15720,
+                             "MemoryMB":  127.45,
+                             "CPUPercent":  0.8
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  32060,
+                             "MemoryMB":  126.16,
+                             "CPUPercent":  0.45
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  23784,
+                             "MemoryMB":  126.15,
+                             "CPUPercent":  2.23
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  32404,
+                             "MemoryMB":  123.36,
+                             "CPUPercent":  0.45
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  32268,
+                             "MemoryMB":  122.63,
+                             "CPUPercent":  0.53
+                         },
+                         {
+                             "Name":  "1Password",
+                             "Id":  23856,
+                             "MemoryMB":  122.47,
+                             "CPUPercent":  1.61
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  6976,
+                             "MemoryMB":  121.57,
+                             "CPUPercent":  0.61
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  28532,
+                             "MemoryMB":  120.96,
+                             "CPUPercent":  8.09
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  23952,
+                             "MemoryMB":  118.36,
+                             "CPUPercent":  0.55
+                         },
+                         {
+                             "Name":  "AMDRSSrcExt",
+                             "Id":  24772,
+                             "MemoryMB":  118.15,
+                             "CPUPercent":  0.86
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  13752,
+                             "MemoryMB":  117.17,
+                             "CPUPercent":  1.22
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  3860,
+                             "MemoryMB":  112.88,
+                             "CPUPercent":  0.56
+                         },
+                         {
+                             "Name":  "node",
+                             "Id":  29864,
+                             "MemoryMB":  111.43,
+                             "CPUPercent":  1.44
+                         },
+                         {
+                             "Name":  "Creative Cloud UI Helper",
+                             "Id":  27324,
+                             "MemoryMB":  109.45,
+                             "CPUPercent":  1.52
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  32472,
+                             "MemoryMB":  106.54,
+                             "CPUPercent":  0.31
+                         },
+                         {
+                             "Name":  "node",
+                             "Id":  28088,
+                             "MemoryMB":  106.03,
+                             "CPUPercent":  3.97
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  24900,
+                             "MemoryMB":  103.18,
+                             "CPUPercent":  2.59
+                         },
+                         {
+                             "Name":  "steam",
+                             "Id":  19160,
+                             "MemoryMB":  102.43,
+                             "CPUPercent":  3.11
+                         },
+                         {
+                             "Name":  "TextInputHost",
+                             "Id":  28104,
+                             "MemoryMB":  101.97,
+                             "CPUPercent":  1.23
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  24288,
+                             "MemoryMB":  98.52,
+                             "CPUPercent":  1.53
+                         },
+                         {
+                             "Name":  "ShellExperienceHost",
+                             "Id":  16652,
+                             "MemoryMB":  95.36,
+                             "CPUPercent":  0.33
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  15308,
+                             "MemoryMB":  94.75,
+                             "CPUPercent":  0.77
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  20732,
+                             "MemoryMB":  92.33,
+                             "CPUPercent":  2.83
+                         },
+                         {
+                             "Name":  "GoogleDriveFS",
+                             "Id":  20016,
+                             "MemoryMB":  89.39,
+                             "CPUPercent":  2.17
+                         },
+                         {
+                             "Name":  "EpicWebHelper",
+                             "Id":  19316,
+                             "MemoryMB":  87.61,
+                             "CPUPercent":  0.59
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  23944,
+                             "MemoryMB":  87.56,
+                             "CPUPercent":  0.09
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  31016,
+                             "MemoryMB":  86.27,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  31156,
+                             "MemoryMB":  83.71,
+                             "CPUPercent":  0.84
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  27992,
+                             "MemoryMB":  83.68,
+                             "CPUPercent":  0.95
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  32900,
+                             "MemoryMB":  83.52,
+                             "CPUPercent":  0.75
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  33492,
+                             "MemoryMB":  83.46,
+                             "CPUPercent":  0.81
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  2416,
+                             "MemoryMB":  83.34,
+                             "CPUPercent":  0.84
+                         },
+                         {
+                             "Name":  "Red Giant Service",
+                             "Id":  6244,
+                             "MemoryMB":  82.52,
+                             "CPUPercent":  0.56
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  21052,
+                             "MemoryMB":  82.16,
+                             "CPUPercent":  0.31
+                         },
+                         {
+                             "Name":  "powershell",
+                             "Id":  29936,
+                             "MemoryMB":  80.36,
+                             "CPUPercent":  0.27
+                         },
+                         {
+                             "Name":  "TabTip",
+                             "Id":  5992,
+                             "MemoryMB":  79.78,
+                             "CPUPercent":  0.53
+                         },
+                         {
+                             "Name":  "nvcontainer",
+                             "Id":  2868,
+                             "MemoryMB":  79.33,
+                             "CPUPercent":  16.89
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  19488,
+                             "MemoryMB":  79.2,
+                             "CPUPercent":  0.83
+                         },
+                         {
+                             "Name":  "CrossDeviceResume",
+                             "Id":  11016,
+                             "MemoryMB":  72.5,
+                             "CPUPercent":  0.34
+                         },
+                         {
+                             "Name":  "1Password",
+                             "Id":  25408,
+                             "MemoryMB":  72.3,
+                             "CPUPercent":  0.48
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  14636,
+                             "MemoryMB":  70.05,
+                             "CPUPercent":  0.34
+                         },
+                         {
+                             "Name":  "NVDisplay.Container",
+                             "Id":  4216,
+                             "MemoryMB":  68.04,
+                             "CPUPercent":  4.89
+                         },
+                         {
+                             "Name":  "Widgets",
+                             "Id":  12528,
+                             "MemoryMB":  67.88,
+                             "CPUPercent":  0.69
+                         },
+                         {
+                             "Name":  "ShellHost",
+                             "Id":  10252,
+                             "MemoryMB":  67.82,
+                             "CPUPercent":  0.16
+                         },
+                         {
+                             "Name":  "Registry",
+                             "Id":  472,
+                             "MemoryMB":  63.59,
+                             "CPUPercent":  0.41
+                         },
+                         {
+                             "Name":  "NVDisplay.Container",
+                             "Id":  3268,
+                             "MemoryMB":  59.46,
+                             "CPUPercent":  2.17
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  10348,
+                             "MemoryMB":  59.27,
+                             "CPUPercent":  2.11
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  22436,
+                             "MemoryMB":  58.36,
+                             "CPUPercent":  0.59
+                         },
+                         {
+                             "Name":  "RadeonSoftware",
+                             "Id":  24484,
+                             "MemoryMB":  58.17,
+                             "CPUPercent":  0.81
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  30524,
+                             "MemoryMB":  56.87,
+                             "CPUPercent":  0.12
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5252,
+                             "MemoryMB":  54.66,
+                             "CPUPercent":  1.45
+                         },
+                         {
+                             "Name":  "CoreSync",
+                             "Id":  27708,
+                             "MemoryMB":  53.45,
+                             "CPUPercent":  0.59
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  12472,
+                             "MemoryMB":  51.4,
+                             "CPUPercent":  0.73
+                         },
+                         {
+                             "Name":  "Creative Cloud Helper",
+                             "Id":  29200,
+                             "MemoryMB":  50.24,
+                             "CPUPercent":  0.36
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5468,
+                             "MemoryMB":  50.06,
+                             "CPUPercent":  0.73
+                         },
+                         {
+                             "Name":  "sihost",
+                             "Id":  1892,
+                             "MemoryMB":  50.03,
+                             "CPUPercent":  1.02
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  30696,
+                             "MemoryMB":  48.97,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "EpicWebHelper",
+                             "Id":  19096,
+                             "MemoryMB":  48.73,
+                             "CPUPercent":  0.95
+                         },
+                         {
+                             "Name":  "nvcontainer",
+                             "Id":  6736,
+                             "MemoryMB":  46.57,
+                             "CPUPercent":  3.95
+                         },
+                         {
+                             "Name":  "CodeSetup-stable-c9d77990917f3102ada88be140d28b038d1dd7c7.tmp",
+                             "Id":  31932,
+                             "MemoryMB":  46.47,
+                             "CPUPercent":  8.34
+                         },
+                         {
+                             "Name":  "RuntimeBroker",
+                             "Id":  12588,
+                             "MemoryMB":  44.01,
+                             "CPUPercent":  0.28
+                         },
+                         {
+                             "Name":  "Creative Cloud Helper",
+                             "Id":  28580,
+                             "MemoryMB":  42.78,
+                             "CPUPercent":  0.31
+                         },
+                         {
+                             "Name":  "1Password",
+                             "Id":  25452,
+                             "MemoryMB":  42.78,
+                             "CPUPercent":  0.14
+                         },
+                         {
+                             "Name":  "nvcontainer",
+                             "Id":  5344,
+                             "MemoryMB":  42.55,
+                             "CPUPercent":  0.89
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  6716,
+                             "MemoryMB":  42.02,
+                             "CPUPercent":  0.38
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3028,
+                             "MemoryMB":  41.93,
+                             "CPUPercent":  0.62
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  25044,
+                             "MemoryMB":  41.85,
+                             "CPUPercent":  1.06
+                         },
+                         {
+                             "Name":  "SearchIndexer",
+                             "Id":  7784,
+                             "MemoryMB":  39.35,
+                             "CPUPercent":  53.19
+                         },
+                         {
+                             "Name":  "EpicWebHelper",
+                             "Id":  22664,
+                             "MemoryMB":  39.08,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  20784,
+                             "MemoryMB":  38.28,
+                             "CPUPercent":  0.36
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  9068,
+                             "MemoryMB":  37.76,
+                             "CPUPercent":  0.22
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  14672,
+                             "MemoryMB":  37.51,
+                             "CPUPercent":  0.23
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  7744,
+                             "MemoryMB":  36.93,
+                             "CPUPercent":  0.27
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  22264,
+                             "MemoryMB":  36.64,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "Creative Cloud UI Helper",
+                             "Id":  27392,
+                             "MemoryMB":  36.2,
+                             "CPUPercent":  0.36
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4756,
+                             "MemoryMB":  36.05,
+                             "CPUPercent":  5.45
+                         },
+                         {
+                             "Name":  "ctfmon",
+                             "Id":  7132,
+                             "MemoryMB":  35.79,
+                             "CPUPercent":  1.52
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  16988,
+                             "MemoryMB":  35.2,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2060,
+                             "MemoryMB":  34.78,
+                             "CPUPercent":  1.66
+                         },
+                         {
+                             "Name":  "lsass",
+                             "Id":  2024,
+                             "MemoryMB":  34.33,
+                             "CPUPercent":  2.33
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  15328,
+                             "MemoryMB":  33.97,
+                             "CPUPercent":  0.3
+                         },
+                         {
+                             "Name":  "wireguard",
+                             "Id":  4432,
+                             "MemoryMB":  33.03,
+                             "CPUPercent":  0.16
+                         },
+                         {
+                             "Name":  "WidgetService",
+                             "Id":  13096,
+                             "MemoryMB":  32.25,
+                             "CPUPercent":  0.47
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  16360,
+                             "MemoryMB":  31.66,
+                             "CPUPercent":  0.14
+                         },
+                         {
+                             "Name":  "FileCoAuth",
+                             "Id":  16588,
+                             "MemoryMB":  31.32,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  19716,
+                             "MemoryMB":  31.12,
+                             "CPUPercent":  0.61
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  12580,
+                             "MemoryMB":  29.19,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "RuntimeBroker",
+                             "Id":  16904,
+                             "MemoryMB":  28.66,
+                             "CPUPercent":  0.22
+                         },
+                         {
+                             "Name":  "MpDefenderCoreService",
+                             "Id":  5380,
+                             "MemoryMB":  28.48,
+                             "CPUPercent":  0.25
+                         },
+                         {
+                             "Name":  "AMDRSServ",
+                             "Id":  26584,
+                             "MemoryMB":  27.96,
+                             "CPUPercent":  0.47
+                         },
+                         {
+                             "Name":  "SecurityHealthService",
+                             "Id":  16324,
+                             "MemoryMB":  27.68,
+                             "CPUPercent":  0.25
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  1916,
+                             "MemoryMB":  27.59,
+                             "CPUPercent":  0.41
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3556,
+                             "MemoryMB":  27.06,
+                             "CPUPercent":  0.92
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3424,
+                             "MemoryMB":  26.89,
+                             "CPUPercent":  0.62
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  8176,
+                             "MemoryMB":  26.78,
+                             "CPUPercent":  0.09
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  13700,
+                             "MemoryMB":  26.43,
+                             "CPUPercent":  0.09
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  15812,
+                             "MemoryMB":  26.12,
+                             "CPUPercent":  0.17
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5304,
+                             "MemoryMB":  25.73,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5260,
+                             "MemoryMB":  25.56,
+                             "CPUPercent":  3.34
+                         },
+                         {
+                             "Name":  "InstallHelper",
+                             "Id":  5724,
+                             "MemoryMB":  25.47,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4672,
+                             "MemoryMB":  25.07,
+                             "CPUPercent":  0.52
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2216,
+                             "MemoryMB":  24.98,
+                             "CPUPercent":  0.41
+                         },
+                         {
+                             "Name":  "remoting_host",
+                             "Id":  6804,
+                             "MemoryMB":  24.71,
+                             "CPUPercent":  0.16
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5288,
+                             "MemoryMB":  24.5,
+                             "CPUPercent":  1.34
+                         },
+                         {
+                             "Name":  "Creative Cloud UI Helper",
+                             "Id":  27380,
+                             "MemoryMB":  23.88,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "hserver",
+                             "Id":  5328,
+                             "MemoryMB":  23.46,
+                             "CPUPercent":  0.16
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4348,
+                             "MemoryMB":  23.18,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  32032,
+                             "MemoryMB":  22.76,
+                             "CPUPercent":  0.14
+                         },
+                         {
+                             "Name":  "sesinetd",
+                             "Id":  6160,
+                             "MemoryMB":  22.54,
+                             "CPUPercent":  0.17
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  7836,
+                             "MemoryMB":  22.44,
+                             "CPUPercent":  4.94
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  11892,
+                             "MemoryMB":  22.25,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "GoogleDriveFS",
+                             "Id":  19952,
+                             "MemoryMB":  21.96,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "wireguard",
+                             "Id":  5348,
+                             "MemoryMB":  21.8,
+                             "CPUPercent":  0.11
+                         },
+                         {
+                             "Name":  "AdobeNotificationClient",
+                             "Id":  29656,
+                             "MemoryMB":  21.5,
+                             "CPUPercent":  0.22
+                         },
+                         {
+                             "Name":  "atieclxx",
+                             "Id":  3760,
+                             "MemoryMB":  21.42,
+                             "CPUPercent":  0.98
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3056,
+                             "MemoryMB":  21.16,
+                             "CPUPercent":  0.59
+                         },
+                         {
+                             "Name":  "WmiPrvSE",
+                             "Id":  11112,
+                             "MemoryMB":  21.13,
+                             "CPUPercent":  1.05
+                         },
+                         {
+                             "Name":  "ASUS DriverHub",
+                             "Id":  11284,
+                             "MemoryMB":  21,
+                             "CPUPercent":  0.34
+                         },
+                         {
+                             "Name":  "taskhostw",
+                             "Id":  3088,
+                             "MemoryMB":  20.69,
+                             "CPUPercent":  0.22
+                         },
+                         {
+                             "Name":  "spoolsv",
+                             "Id":  4616,
+                             "MemoryMB":  20.69,
+                             "CPUPercent":  0.11
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  19744,
+                             "MemoryMB":  20.18,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "winlogon",
+                             "Id":  1488,
+                             "MemoryMB":  19.25,
+                             "CPUPercent":  0.33
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  14900,
+                             "MemoryMB":  18.99,
+                             "CPUPercent":  0.09
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  25116,
+                             "MemoryMB":  18.95,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3740,
+                             "MemoryMB":  18.88,
+                             "CPUPercent":  2.44
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2128,
+                             "MemoryMB":  18.63,
+                             "CPUPercent":  6.38
+                         },
+                         {
+                             "Name":  "steamservice",
+                             "Id":  18860,
+                             "MemoryMB":  18.55,
+                             "CPUPercent":  0.23
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  18192,
+                             "MemoryMB":  18.55,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  20860,
+                             "MemoryMB":  18.25,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "RtkAudUService64",
+                             "Id":  5388,
+                             "MemoryMB":  17.12,
+                             "CPUPercent":  0.19
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  20044,
+                             "MemoryMB":  17.09,
+                             "CPUPercent":  0.12
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4412,
+                             "MemoryMB":  17.02,
+                             "CPUPercent":  0.38
+                         },
+                         {
+                             "Name":  "amdfendrsr",
+                             "Id":  3592,
+                             "MemoryMB":  16.89,
+                             "CPUPercent":  1.09
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2684,
+                             "MemoryMB":  16.57,
+                             "CPUPercent":  0.28
+                         },
+                         {
+                             "Name":  "RtkAudUService64",
+                             "Id":  7740,
+                             "MemoryMB":  16.55,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  7748,
+                             "MemoryMB":  16.32,
+                             "CPUPercent":  0.11
+                         },
+                         {
+                             "Name":  "NisSrv",
+                             "Id":  10068,
+                             "MemoryMB":  15.78,
+                             "CPUPercent":  1.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  31512,
+                             "MemoryMB":  15.75,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2724,
+                             "MemoryMB":  15.45,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5276,
+                             "MemoryMB":  15.42,
+                             "CPUPercent":  0.19
+                         },
+                         {
+                             "Name":  "AggregatorHost",
+                             "Id":  8980,
+                             "MemoryMB":  15.36,
+                             "CPUPercent":  0.16
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  10668,
+                             "MemoryMB":  15.34,
+                             "CPUPercent":  0.27
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5792,
+                             "MemoryMB":  14.87,
+                             "CPUPercent":  0.11
+                         },
+                         {
+                             "Name":  "logi_lamparray_service",
+                             "Id":  6132,
+                             "MemoryMB":  14.85,
+                             "CPUPercent":  0.84
+                         },
+                         {
+                             "Name":  "DiscordSystemHelper",
+                             "Id":  30044,
+                             "MemoryMB":  14.83,
+                             "CPUPercent":  0.38
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4064,
+                             "MemoryMB":  14.61,
+                             "CPUPercent":  0.95
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  7908,
+                             "MemoryMB":  14.45,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "remoting_host",
+                             "Id":  5236,
+                             "MemoryMB":  14.36,
+                             "CPUPercent":  0.11
+                         },
+                         {
+                             "Name":  "DiscordSystemHelper",
+                             "Id":  7864,
+                             "MemoryMB":  14.13,
+                             "CPUPercent":  0.64
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2716,
+                             "MemoryMB":  13.99,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  7892,
+                             "MemoryMB":  13.95,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "RuntimeBroker",
+                             "Id":  3536,
+                             "MemoryMB":  13.91,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "RuntimeBroker",
+                             "Id":  22576,
+                             "MemoryMB":  13.87,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2732,
+                             "MemoryMB":  13.76,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2852,
+                             "MemoryMB":  13.51,
+                             "CPUPercent":  0.34
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  9084,
+                             "MemoryMB":  13.5,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  9196,
+                             "MemoryMB":  13.44,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "WmiPrvSE",
+                             "Id":  7692,
+                             "MemoryMB":  13.36,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3524,
+                             "MemoryMB":  13.25,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "ADU",
+                             "Id":  8332,
+                             "MemoryMB":  13.21,
+                             "CPUPercent":  1.03
+                         },
+                         {
+                             "Name":  "AdobeUpdateService",
+                             "Id":  5244,
+                             "MemoryMB":  13.09,
+                             "CPUPercent":  0.12
+                         },
+                         {
+                             "Name":  "AdobeIPCBroker",
+                             "Id":  26876,
+                             "MemoryMB":  13.08,
+                             "CPUPercent":  0.39
+                         },
+                         {
+                             "Name":  "CodeSetup-stable-c9d77990917f3102ada88be140d28b038d1dd7c7",
+                             "Id":  33316,
+                             "MemoryMB":  13.03,
+                             "CPUPercent":  0.12
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  7456,
+                             "MemoryMB":  13.02,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "smartscreen",
+                             "Id":  12272,
+                             "MemoryMB":  12.94,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "SecurityHealthSystray",
+                             "Id":  16044,
+                             "MemoryMB":  12.89,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  13636,
+                             "MemoryMB":  12.62,
+                             "CPUPercent":  0.88
+                         },
+                         {
+                             "Name":  "fontdrvhost",
+                             "Id":  2096,
+                             "MemoryMB":  12.46,
+                             "CPUPercent":  0.38
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2900,
+                             "MemoryMB":  12.36,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "services",
+                             "Id":  1972,
+                             "MemoryMB":  12.19,
+                             "CPUPercent":  1.61
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3224,
+                             "MemoryMB":  12.03,
+                             "CPUPercent":  1.12
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3960,
+                             "MemoryMB":  11.94,
+                             "CPUPercent":  0.36
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  6212,
+                             "MemoryMB":  11.93,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3952,
+                             "MemoryMB":  11.86,
+                             "CPUPercent":  0.53
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3908,
+                             "MemoryMB":  11.57,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4208,
+                             "MemoryMB":  11.49,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "AsusUpdateCheck",
+                             "Id":  5664,
+                             "MemoryMB":  11.44,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "WUDFHost",
+                             "Id":  7052,
+                             "MemoryMB":  11.21,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  8724,
+                             "MemoryMB":  11.15,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3496,
+                             "MemoryMB":  11.12,
+                             "CPUPercent":  0.2
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2964,
+                             "MemoryMB":  11.06,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  6704,
+                             "MemoryMB":  11.01,
+                             "CPUPercent":  0.08
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3384,
+                             "MemoryMB":  11,
+                             "CPUPercent":  0.19
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2248,
+                             "MemoryMB":  10.65,
+                             "CPUPercent":  0.42
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3752,
+                             "MemoryMB":  10.55,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3628,
+                             "MemoryMB":  10.39,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4912,
+                             "MemoryMB":  10.23,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "RuntimeBroker",
+                             "Id":  27444,
+                             "MemoryMB":  10.12,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5316,
+                             "MemoryMB":  9.9,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2620,
+                             "MemoryMB":  9.73,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2476,
+                             "MemoryMB":  9.68,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "atiesrxx",
+                             "Id":  3600,
+                             "MemoryMB":  9.48,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  10544,
+                             "MemoryMB":  9.3,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  20464,
+                             "MemoryMB":  9.3,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  23260,
+                             "MemoryMB":  9.29,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  4660,
+                             "MemoryMB":  9.03,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "cncmd",
+                             "Id":  26432,
+                             "MemoryMB":  8.93,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  14300,
+                             "MemoryMB":  8.91,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "taskhostw",
+                             "Id":  29828,
+                             "MemoryMB":  8.85,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3488,
+                             "MemoryMB":  8.7,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  11824,
+                             "MemoryMB":  8.65,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5412,
+                             "MemoryMB":  8.58,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "cmd",
+                             "Id":  13540,
+                             "MemoryMB":  8.36,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "wininit",
+                             "Id":  1896,
+                             "MemoryMB":  8.3,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  8372,
+                             "MemoryMB":  8.28,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "crashpad_handler",
+                             "Id":  19976,
+                             "MemoryMB":  8.18,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2912,
+                             "MemoryMB":  8.14,
+                             "CPUPercent":  0.12
+                         },
+                         {
+                             "Name":  "wlanext",
+                             "Id":  1964,
+                             "MemoryMB":  7.91,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  31544,
+                             "MemoryMB":  7.87,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  27084,
+                             "MemoryMB":  7.86,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  33624,
+                             "MemoryMB":  7.86,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  7024,
+                             "MemoryMB":  7.86,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  33296,
+                             "MemoryMB":  7.84,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  32668,
+                             "MemoryMB":  7.83,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  29888,
+                             "MemoryMB":  7.8,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "AmdPpkgSvc",
+                             "Id":  5676,
+                             "MemoryMB":  7.77,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2844,
+                             "MemoryMB":  7.73,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  3736,
+                             "MemoryMB":  7.71,
+                             "CPUPercent":  0.17
+                         },
+                         {
+                             "Name":  "csrss",
+                             "Id":  1904,
+                             "MemoryMB":  7.52,
+                             "CPUPercent":  2.31
+                         },
+                         {
+                             "Name":  "pet",
+                             "Id":  3400,
+                             "MemoryMB":  7.5,
+                             "CPUPercent":  0.47
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2708,
+                             "MemoryMB":  7.45,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  5296,
+                             "MemoryMB":  7.41,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  27536,
+                             "MemoryMB":  7.27,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "pet",
+                             "Id":  31952,
+                             "MemoryMB":  7.14,
+                             "CPUPercent":  0.16
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2492,
+                             "MemoryMB":  7.1,
+                             "CPUPercent":  0.14
+                         },
+                         {
+                             "Name":  "mtkbtsvc",
+                             "Id":  5688,
+                             "MemoryMB":  7.07,
+                             "CPUPercent":  3.55
+                         },
+                         {
+                             "Name":  "svchost",
+                             "Id":  2612,
+                             "MemoryMB":  7.04,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  28068,
+                             "MemoryMB":  7,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  31960,
+                             "MemoryMB":  6.89,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  31768,
+                             "MemoryMB":  6.89,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "csrss",
+                             "Id":  1724,
+                             "MemoryMB":  6.67,
+                             "CPUPercent":  2.83
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  29348,
+                             "MemoryMB":  6.16,
+                             "CPUPercent":  1.23
+                         },
+                         {
+                             "Name":  "conhost",
+                             "Id":  3096,
+                             "MemoryMB":  5.91,
+                             "CPUPercent":  0.11
+                         },
+                         {
+                             "Name":  "AmdAppCompatSvc",
+                             "Id":  5656,
+                             "MemoryMB":  5.77,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  13728,
+                             "MemoryMB":  5.05,
+                             "CPUPercent":  1.05
+                         },
+                         {
+                             "Name":  "fontdrvhost",
+                             "Id":  2104,
+                             "MemoryMB":  4.77,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "NgcIso",
+                             "Id":  8152,
+                             "MemoryMB":  4.26,
+                             "CPUPercent":  0.06
+                         },
+                         {
+                             "Name":  "LsaIso",
+                             "Id":  2016,
+                             "MemoryMB":  4.23,
+                             "CPUPercent":  0.22
+                         },
+                         {
+                             "Name":  "CCLibrary",
+                             "Id":  29752,
+                             "MemoryMB":  3.87,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "CCXProcess",
+                             "Id":  27792,
+                             "MemoryMB":  3.76,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  17052,
+                             "MemoryMB":  3.67,
+                             "CPUPercent":  0.22
+                         },
+                         {
+                             "Name":  "System",
+                             "Id":  4,
+                             "MemoryMB":  3.41,
+                             "CPUPercent":  47.33
+                         },
+                         {
+                             "Name":  "BraveCrashHandler",
+                             "Id":  6156,
+                             "MemoryMB":  2.53,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "BraveCrashHandler64",
+                             "Id":  6224,
+                             "MemoryMB":  2.27,
+                             "CPUPercent":  0.02
+                         },
+                         {
+                             "Name":  "amdow",
+                             "Id":  24608,
+                             "MemoryMB":  1.77,
+                             "CPUPercent":  0.03
+                         },
+                         {
+                             "Name":  "smss",
+                             "Id":  1048,
+                             "MemoryMB":  1.64,
+                             "CPUPercent":  0.17
+                         },
+                         {
+                             "Name":  "msedgewebview2",
+                             "Id":  19984,
+                             "MemoryMB":  0.54,
+                             "CPUPercent":  0.05
+                         },
+                         {
+                             "Name":  "Idle",
+                             "Id":  0,
+                             "MemoryMB":  0.01,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "Memory Compression",
+                             "Id":  3868,
+                             "MemoryMB":  0,
+                             "CPUPercent":  0
+                         }
+                     ],
+    "Timestamp":  "2026-01-27 21:11:05.866",
+    "RunningDrivers":  [
+                           {
+                               "Name":  "ACPI",
+                               "DisplayName":  "Microsoft ACPI Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "acpiex",
+                               "DisplayName":  "Microsoft ACPIEx Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AFD",
+                               "DisplayName":  "Ancillary Function Driver for Winsock",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "afunix",
+                               "DisplayName":  "afunix",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ahcache",
+                               "DisplayName":  "Application Compatibility Cache",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AmdAppCompat",
+                               "DisplayName":  "AMD Application Compatibility Database",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdfendr",
+                               "DisplayName":  "AMD Crash Defender Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdfendrmgr",
+                               "DisplayName":  "AMD Crash Defender Manager Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdgpio2",
+                               "DisplayName":  "AMD GPIO Client Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdgpio3",
+                               "DisplayName":  "AMD GPIO Client Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdi2c",
+                               "DisplayName":  "AMD I2C Controller Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AmdPpkg",
+                               "DisplayName":  "AMD Provisioning Packages",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AmdPPM",
+                               "DisplayName":  "AMD Processor Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdpsp",
+                               "DisplayName":  "AMD PSP Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amduw23g-195698-fece65a5",
+                               "DisplayName":  "amduw23g-195698-fece65a5",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdwps",
+                               "DisplayName":  "AMD Workload Profiling Scheduling Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AMDXE",
+                               "DisplayName":  "AMD Controller Emulation",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AppID",
+                               "DisplayName":  "AppID Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "applockerfltr",
+                               "DisplayName":  "Smartlocker Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AtiHDAudioService",
+                               "DisplayName":  "AMD Function Driver for HD Audio Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bam",
+                               "DisplayName":  "Background Activity Moderator Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "BasicDisplay",
+                               "DisplayName":  "BasicDisplay",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "BasicRender",
+                               "DisplayName":  "BasicRender",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Beep",
+                               "DisplayName":  "Beep",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bfs",
+                               "DisplayName":  "Brokering File System",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bindflt",
+                               "DisplayName":  "Windows Bind Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bowser",
+                               "DisplayName":  "Browser",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CDD",
+                               "DisplayName":  "Canonical Display Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "cdrom",
+                               "DisplayName":  "CD-ROM Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CimFS",
+                               "DisplayName":  "CimFS",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CldFlt",
+                               "DisplayName":  "Windows Cloud Files Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CLFS",
+                               "DisplayName":  "Common Log (CLFS)",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CNG",
+                               "DisplayName":  "CNG",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CompositeBus",
+                               "DisplayName":  "Composite Bus Enumerator Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "condrv",
+                               "DisplayName":  "Console Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CSC",
+                               "DisplayName":  "Offline Files Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Dfsc",
+                               "DisplayName":  "DFS Namespace Client Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "disk",
+                               "DisplayName":  "Disk Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "DXGKrnl",
+                               "DisplayName":  "LDDM Graphics Subsystem",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "e2fnexpress",
+                               "DisplayName":  "Intel(R) PCI Express Network Connection NetAdapter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "EhStorClass",
+                               "DisplayName":  "Enhanced Storage Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ExecutionContext",
+                               "DisplayName":  "CPU Scheduler for High Performance I/O",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "fastfat",
+                               "DisplayName":  "FAT12/16/32 File System Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FileCrypt",
+                               "DisplayName":  "FileCrypt",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FileInfo",
+                               "DisplayName":  "File Information FS MiniFilter",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FltMgr",
+                               "DisplayName":  "FltMgr",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FTDIBUS",
+                               "DisplayName":  "USB Serial Converter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FTSER2K",
+                               "DisplayName":  "USB Serial Port Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "fvevol",
+                               "DisplayName":  "BitLocker Drive Encryption Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "googledrivefs31931",
+                               "DisplayName":  "googledrivefs31931",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "GPIOClx0101",
+                               "DisplayName":  "Microsoft GPIO Class Extension Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "HDAudBus",
+                               "DisplayName":  "Microsoft UAA Bus Driver for High Definition Audio",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "HidUsb",
+                               "DisplayName":  "Microsoft HID Class Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "HTTP",
+                               "DisplayName":  "HTTP Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "hvservice",
+                               "DisplayName":  "Microsoft Hypervisor Service Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "intelpep",
+                               "DisplayName":  "Intel(R) Power Engine Plug-in Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "IntelPMT",
+                               "DisplayName":  "Intel(R) Platform Monitoring Technology Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "iorate",
+                               "DisplayName":  "Disk I/O Rate Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ITEUcmCxClient",
+                               "DisplayName":  "ITE UcmCx Client Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "kbdclass",
+                               "DisplayName":  "Keyboard Class Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "kbdhid",
+                               "DisplayName":  "Keyboard HID Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "kdnic",
+                               "DisplayName":  "Microsoft Kernel Debug Network Miniport",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "KSecDD",
+                               "DisplayName":  "KSecDD",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "KSecPkg",
+                               "DisplayName":  "KSecPkg",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "KslD",
+                               "DisplayName":  "KslD",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ksthunk",
+                               "DisplayName":  "Kernel Streaming Thunks",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "lltdio",
+                               "DisplayName":  "Link-Layer Topology Discovery Mapper I/O Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "logi_lamparray",
+                               "DisplayName":  "Logitech LampArray Device Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "luafv",
+                               "DisplayName":  "UAC File Virtualization",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "MMCSS",
+                               "DisplayName":  "Multimedia Class Scheduler",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "monitor",
+                               "DisplayName":  "Microsoft Monitor Class Function Driver Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mouclass",
+                               "DisplayName":  "Mouse Class Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mouhid",
+                               "DisplayName":  "Mouse HID Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mountmgr",
+                               "DisplayName":  "Mount Point Manager",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mpsdrv",
+                               "DisplayName":  "Windows Defender Firewall Authorization Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mrxsmb",
+                               "DisplayName":  "SMB MiniRedirector Wrapper and Engine",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mrxsmb20",
+                               "DisplayName":  "SMB 2.0 MiniRedirector",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Msfs",
+                               "DisplayName":  "Msfs",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mshidkmdf",
+                               "DisplayName":  "Pass-through HID to KMDF Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "msisadrv",
+                               "DisplayName":  "msisadrv",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "MsLldp",
+                               "DisplayName":  "Microsoft Link-Layer Discovery Protocol",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "MsSecCore",
+                               "DisplayName":  "Microsoft Security Core Boot Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mssmbios",
+                               "DisplayName":  "Microsoft System Management BIOS Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mtkwecx",
+                               "DisplayName":  "Mediatek PCI LE Extensible Wireless LAN Card Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Mup",
+                               "DisplayName":  "Mup",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NativeWifiP",
+                               "DisplayName":  "NativeWiFi Filter",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NDIS",
+                               "DisplayName":  "NDIS System Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NdisCap",
+                               "DisplayName":  "Microsoft NDIS Capture",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ndisuio",
+                               "DisplayName":  "NDIS Usermode I/O Protocol",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NdisVirtualBus",
+                               "DisplayName":  "Microsoft Virtual Network Adapter Enumerator",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ndu",
+                               "DisplayName":  "Windows Network Data Usage Monitoring Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NetAdapterCx",
+                               "DisplayName":  "Network Adapter WDF Class Extension Library",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NetBIOS",
+                               "DisplayName":  "NetBIOS Interface",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NetBT",
+                               "DisplayName":  "NetBT",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Npfs",
+                               "DisplayName":  "Npfs",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "npsvctrig",
+                               "DisplayName":  "Named pipe service trigger provider",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nsiproxy",
+                               "DisplayName":  "NSI Proxy Service Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ntfs",
+                               "DisplayName":  "Ntfs",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Null",
+                               "DisplayName":  "Null",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NVHDA",
+                               "DisplayName":  "Service for NVIDIA High Definition Audio Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nvlddmkm",
+                               "DisplayName":  "nvlddmkm",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nvmedisk",
+                               "DisplayName":  "Microsoft NVMe disk driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nvvad_WaveExtensible",
+                               "DisplayName":  "NVIDIA Virtual Audio Device (Wave Extensible) (WDM)",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "partmgr",
+                               "DisplayName":  "Partition driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "pci",
+                               "DisplayName":  "PCI Bus Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "pcw",
+                               "DisplayName":  "Performance Counters for Windows Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "pdc",
+                               "DisplayName":  "pdc",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "PEAUTH",
+                               "DisplayName":  "PEAUTH",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "PRM",
+                               "DisplayName":  "Microsoft PRM Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Psched",
+                               "DisplayName":  "QoS Packet Scheduler",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rdbss",
+                               "DisplayName":  "Redirected Buffering Sub System",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rdpbus",
+                               "DisplayName":  "Remote Desktop Device Redirector Bus Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rdyboost",
+                               "DisplayName":  "ReadyBoost",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rhproxy",
+                               "DisplayName":  "Resource Hub proxy driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rspndr",
+                               "DisplayName":  "Link-Layer Topology Discovery Responder",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rt26cx21",
+                               "DisplayName":  "Realtek NetAdapter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "RtkUsbAD_2422",
+                               "DisplayName":  "Realtek USB Audio Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "spaceport",
+                               "DisplayName":  "Storage Spaces Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "SpbCx",
+                               "DisplayName":  "Simple Peripheral Bus Support Library",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "srv2",
+                               "DisplayName":  "Server SMB 2.xxx Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "srvnet",
+                               "DisplayName":  "srvnet",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "storahci",
+                               "DisplayName":  "Microsoft Standard SATA AHCI Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "stornvme",
+                               "DisplayName":  "Microsoft Standard NVM Express Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "storqosflt",
+                               "DisplayName":  "Storage QoS Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "swenum",
+                               "DisplayName":  "Software Bus Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Tcpip",
+                               "DisplayName":  "TCP/IP Protocol Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "tcpipreg",
+                               "DisplayName":  "@%SystemRoot%\\System32\\drivers\\tcpipreg.sys,-10110,",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "tdx",
+                               "DisplayName":  "NetIO Legacy TDI Support Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "TPM",
+                               "DisplayName":  "TPM",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UcmCx0101",
+                               "DisplayName":  "USB Connector Manager KMDF Class Extension",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UCPD",
+                               "DisplayName":  "UCPD",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ucx01000",
+                               "DisplayName":  "USB Host Support Library",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UEFI",
+                               "DisplayName":  "Microsoft UEFI Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "uiomap",
+                               "DisplayName":  "Microsoft UIO Mapper Driver Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "umbus",
+                               "DisplayName":  "UMBus Enumerator Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UnionFS",
+                               "DisplayName":  "UnionFS",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Usb4DeviceRouter",
+                               "DisplayName":  "USB4 Device Router Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Usb4HostRouter",
+                               "DisplayName":  "USB4 Host Router Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "usbccgp",
+                               "DisplayName":  "Microsoft USB Generic Parent Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "USBHUB3",
+                               "DisplayName":  "SuperSpeed Hub",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "usbser",
+                               "DisplayName":  "Microsoft USB Serial Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "USBSTOR",
+                               "DisplayName":  "USB Mass Storage Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "USBXHCI",
+                               "DisplayName":  "USB xHCI Compliant Host Controller",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "vdrvroot",
+                               "DisplayName":  "Microsoft Virtual Drive Enumerator",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "vhf",
+                               "DisplayName":  "Virtual HID Framework (VHF) Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Vid",
+                               "DisplayName":  "Vid",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volmgr",
+                               "DisplayName":  "Volume Manager Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volmgrx",
+                               "DisplayName":  "Dynamic Volume Manager",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volsnap",
+                               "DisplayName":  "Volume Shadow Copy driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volume",
+                               "DisplayName":  "Volume driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "vwififlt",
+                               "DisplayName":  "Virtual WiFi Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "wanarp",
+                               "DisplayName":  "Remote Access IP ARP Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "wcifs",
+                               "DisplayName":  "Windows Container Isolation",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Wdf01000",
+                               "DisplayName":  "Kernel Mode Driver Frameworks service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WdFilter",
+                               "DisplayName":  "Microsoft Defender Antivirus Mini-Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WdNisDrv",
+                               "DisplayName":  "Microsoft Defender Antivirus Network Inspection System Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WFPLWFS",
+                               "DisplayName":  "Microsoft Windows Filtering Platform",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Wificx",
+                               "DisplayName":  "Wifi Network Adapter Class Extension",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WindowsTrustedRT",
+                               "DisplayName":  "Windows Trusted Execution Environment Class Extension",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WindowsTrustedRTProxy",
+                               "DisplayName":  "Microsoft Windows Trusted Runtime Secure Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WINUSB",
+                               "DisplayName":  "WinUsb Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WmiAcpi",
+                               "DisplayName":  "Microsoft Windows Management Interface for ACPI",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Wof",
+                               "DisplayName":  "Windows Overlay File System Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WpdUpFltr",
+                               "DisplayName":  "WPD Upper Class Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "wtd",
+                               "DisplayName":  "wtd",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WUDFRd",
+                               "DisplayName":  "Windows Driver Foundation - User-mode Driver Framework Reflector",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WUDFWpdFs",
+                               "DisplayName":  "WPD File System driver",
+                               "State":  "Running"
+                           }
+                       ],
+    "Metrics":  {
+                    "MemoryUsagePercent":  21.24,
+                    "Timestamp":  "2026-01-27 21:11:07.005",
+                    "MemoryAvailableMB":  75524.52,
+                    "MemoryTotalMB":  95886.02,
+                    "CPUUsagePercent":  5
+                }
+}

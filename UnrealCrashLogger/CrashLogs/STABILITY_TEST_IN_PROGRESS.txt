@@ -1,0 +1,178 @@
+==========================================
+   STABILITY TEST IN PROGRESS
+==========================================
+Date: January 27, 2026 21:40 PM
+Status: Testing RAM at 3200MHz (Safe Speed)
+
+Changes Made:
+✅ Disabled DOCP (was set to DOCP I at 4800MHz)
+✅ Set Ai Overclock Tuner to "Auto"
+✅ Set Memory Frequency to 3200MHz
+✅ Rebooted successfully
+
+==========================================
+EXPECTED RESULTS
+==========================================
+
+BEST CASE (Most Likely):
+- System runs stable for 6-8 hours with NO crashes
+- This means: DOCP at 4800MHz was incompatible
+- Solution: Update BIOS, then retry DOCP
+
+GOOD CASE:
+- System runs for a few hours then crashes once or twice
+- This means: Platform is marginally unstable even at 3200MHz
+- Solution: Run at 3200MHz permanently OR RMA motherboard
+
+BAD CASE:
+- System crashes immediately or frequently
+- This means: Motherboard memory controller is defective
+- Solution: RMA motherboard to ASUS
+
+==========================================
+MONITORING CHECKLIST
+==========================================
+
+Next 2 Hours (Critical):
+[ ] Monitor for any crashes
+[ ] Check Event Viewer for BSOD events
+[ ] Keep PC doing normal work (browsing, apps)
+[ ] Note exact time if crash occurs
+
+Next 6 Hours (Testing):
+[ ] Continue normal usage
+[ ] Run some moderate loads (video editing, gaming)
+[ ] Check system every hour
+[ ] Note any unusual behavior
+
+Next 24 Hours (Full Test):
+[ ] If stable for 24 hours = likely fixed
+[ ] System is running at 3200MHz (25% slower than 4800MHz)
+[ ] Performance impact minimal for most tasks
+
+==========================================
+IF NO CRASHES OCCUR IN NEXT 6 HOURS
+==========================================
+
+This is the correct fix:
+
+SHORT TERM (Use Now):
+- Keep RAM at 3200MHz
+- Keep DOCP/EXPO disabled
+- System will be stable
+
+MEDIUM TERM (Next Week):
+1. Download latest BIOS from ASUS website
+2. Update BIOS to newest version
+3. After BIOS update, try enabling DOCP I again
+4. If stable → Enjoy 4800MHz performance
+5. If crashes → Keep at 3200MHz
+
+LONG TERM:
+- Wait for AMD/ASUS to release platform stability updates
+- New BIOS versions coming regularly
+- Eventually EXPO should work perfectly
+
+==========================================
+ABOUT THAT RAID MESSAGE
+==========================================
+
+You saw: "RAID configuration was built, ensure to set SATA Configuration to RAID mode"
+
+What it means:
+- Your BIOS has RAID support built in
+- You can use it if you want multiple drives in RAID
+- You currently have 3 SSDs (not in RAID)
+- You can safely ignore this message
+
+How to make it go away (optional):
+1. Enter BIOS again (Delete during boot)
+2. Go to Main or Boot tab
+3. Look for "SATA Mode" or "RAID Configuration"
+4. Set to "AHCI" (not RAID)
+5. Save and exit
+
+For now: Just skip the message and boot normally
+
+==========================================
+PERFORMANCE IMPACT OF 3200MHz vs 4800MHz
+==========================================
+
+At 3200MHz, you'll notice:
+- Gaming: 2-5% performance drop (minor)
+- Video editing: 3-8% slower (noticeable but acceptable)
+- Daily usage: NO NOTICEABLE DIFFERENCE
+- System responsiveness: Identical
+- Stability: DRAMATICALLY BETTER
+
+The 3200MHz is a safe speed that ALL DDR5 systems support.
+Your 4800MHz RAM is "overclocked" beyond safe baseline.
+
+Worth the trade-off to stop constant crashes!
+
+==========================================
+NEXT ACTIONS DEPENDING ON RESULTS
+==========================================
+
+SCENARIO 1: Stable for 6+ hours
+→ Keep 3200MHz, update BIOS next week, retry EXPO
+
+SCENARIO 2: Crashes 1-2 times in 6 hours
+→ Keep 3200MHz as permanent workaround
+→ Consider RMA if too many crashes
+
+SCENARIO 3: Crashes frequently (>1 per hour)
+→ Motherboard likely defective
+→ RMA to ASUS immediately
+→ Use Safe Mode meanwhile
+
+==========================================
+HOW TO CHECK IF CRASHES HAPPEN
+==========================================
+
+Method 1: Watch Event Viewer
+1. Open Event Viewer (Search: "Event Viewer")
+2. Go to Windows Logs → System
+3. Look for:
+   - Critical (red X)
+   - Kernel-Power ID 41
+   - Any bugcheck codes
+4. Check every 30-60 minutes
+
+Method 2: Check Task Manager
+1. Open Task Manager (Ctrl+Shift+Esc)
+2. Go to Performance → Memory
+3. Should show 3200 MHz (not 4800)
+4. Write down the number
+
+Method 3: Use your monitoring script
+1. cd e:\APPS\Scripts
+2. .\CrashDiagnostics.ps1 -Mode Report
+3. Check for new BSODs
+
+==========================================
+COMMUNICATION PLAN
+==========================================
+
+Update me when:
+1. System has been stable for 2 hours
+2. System crashes again (time + error code)
+3. You've gone 6 hours without crashes
+4. You're ready to update BIOS
+
+==========================================
+SUMMARY
+==========================================
+
+Problem: DOCP at 4800MHz unstable on X870E + Ryzen 9950X
+Temporary Fix: Running at 3200MHz with DOCP disabled
+Expected: System should be rock stable now
+Next Step: Test for 6-8 hours
+Final Fix: Update BIOS when you're ready
+
+Your system should NOT crash anymore.
+If it does, it's a hardware defect (motherboard RMA).
+
+Status: IN TESTING - CHECK BACK IN 2 HOURS
+
+Last Updated: 2026-01-27 21:40:00

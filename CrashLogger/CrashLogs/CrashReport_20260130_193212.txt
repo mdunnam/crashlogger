@@ -1,0 +1,179 @@
+﻿==================================================================================================
+CRASH DIAGNOSTICS REPORT
+Generated: 2026-01-30 19:32:12
+==================================================================================================
+
+[ BLUE SCREEN OF DEATH (BSOD) ANALYSIS - Last 24 Hours ]
+----------------------------------------------------------------------------------------------------
+CRITICAL: 11 BSOD event(s) detected!
+
+[BUGCHECK] 01/30/2026 15:59:34
+  Bugcheck Code: 0x0000001e
+  Minidump: C:\WINDOWS\Minidump\013026-20484-01.dmp.
+  Description: KMODE_EXCEPTION_NOT_HANDLED - Kernel mode error
+
+[BUGCHECK] 01/30/2026 15:47:33
+  Bugcheck Code: 0x0000007e
+  Minidump: C:\WINDOWS\Minidump\013026-18859-01.dmp.
+  Description: Unknown bugcheck code
+
+[BUGCHECK] 01/30/2026 11:39:10
+  Bugcheck Code: 0x0000003d
+  Minidump: C:\WINDOWS\Minidump\013026-18453-01.dmp.
+  Description: Unknown bugcheck code
+
+[BUGCHECK] 01/30/2026 07:54:00
+  Bugcheck Code: 0x00000139
+  Minidump: C:\WINDOWS\Minidump\013026-23921-01.dmp.
+  Description: Unknown bugcheck code
+
+[BUGCHECK] 01/30/2026 06:07:16
+  Bugcheck Code: 0x0000018b
+  Minidump: C:\WINDOWS\Minidump\013026-18578-01.dmp.
+  Description: Unknown bugcheck code
+
+[BUGCHECK] 01/30/2026 04:23:22
+  Bugcheck Code: 0x0000000a
+  Minidump: C:\WINDOWS\Minidump\013026-23796-01.dmp.
+  Description: IRQL_NOT_LESS_OR_EQUAL - Bad driver or hardware
+
+[BUGCHECK] 01/30/2026 04:11:46
+  Bugcheck Code: 0x00020001
+  Minidump: C:\WINDOWS\Minidump\013026-18421-01.dmp.
+  Description: HYPERVISOR_ERROR - Virtualization issue
+
+[BUGCHECK] 01/30/2026 03:49:52
+  Bugcheck Code: 0x0000000a
+  Minidump: C:\WINDOWS\Minidump\013026-24000-01.dmp.
+  Description: IRQL_NOT_LESS_OR_EQUAL - Bad driver or hardware
+
+[BUGCHECK] 01/29/2026 22:50:04
+  Bugcheck Code: 0x0000007e
+  Minidump: C:\WINDOWS\Minidump\012926-28921-01.dmp.
+  Description: Unknown bugcheck code
+
+[BUGCHECK] 01/29/2026 22:33:21
+  Bugcheck Code: 0x0000001a
+  Minidump: C:\WINDOWS\Minidump\012926-21984-01.dmp.
+  Description: Unknown bugcheck code
+
+
+[ RECENT CRITICAL EVENTS - Last 24 Hours ]
+----------------------------------------------------------------------------------------------------
+[ERROR] 01/30/2026 17:12:01 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 17:12:01 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 17:12:01 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 17:12:01 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:51:27 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:51:27 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:51:27 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:51:27 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:38:10 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:38:10 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:38:10 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:38:10 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:25:34 - EventLog
+  Message: The previous system shutdown at 3:59:35 PM on ‎1/‎30/‎2026 was unexpected.
+
+[ERROR] 01/30/2026 16:25:34 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:25:34 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:25:34 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:25:34 - BTHUSB
+  Message: The Bluetooth driver expected an HCI event with a certain size but did not receive it.
+
+[ERROR] 01/30/2026 16:25:13 - Microsoft-Windows-Kernel-Power
+  Message: The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexp...
+
+[ERROR] 01/30/2026 16:25:13 - volmgr
+  Message: Dump file creation failed due to error during dump creation. BugCheckProgress was: 0x0004004F
+
+[ERROR] 01/30/2026 15:59:38 - Service Control Manager
+  Message: The Red Giant Service service terminated unexpectedly.  It has done this 1 time(s).  The following corrective action will be taken in 60000 millisecon...
+
+
+[ DRIVER ANALYSIS - Recently Updated (Last 14 Days) ]
+----------------------------------------------------------------------------------------------------
+WARNING: Recently modified drivers are common crash culprits!
+
+** NVIDIA DRIVERS (Common crash cause) **
+  DRIVER: nvhda64v.sys
+    Modified: 01/20/2026 09:42:18
+    State: Running
+    Size: 0.12 MB
+
+Total drivers updated: 6
+
+[ MEMORY DIAGNOSTICS ]
+----------------------------------------------------------------------------------------------------
+Total RAM: 96 GB
+Memory Modules: 2
+Memory Speed: 4800 MHz
+Manufacturer: Kingston
+Part Numbers: KF564C32-48                   , KF564C32-48                   
+Memory Diagnostic Events: 0
+
+
+[ TOP MEMORY-CONSUMING PROCESSES ]
+----------------------------------------------------------------------------------------------------
+Format: Process Name | PID | Memory (MB) | CPU %
+
+remoting_host                            | 7696     | 1328.59    | 241.14%
+Code                                     | 31824    | 926.35     | 21.11%
+Code                                     | 28712    | 785.7      | 29.3%
+Code                                     | 28880    | 781.5      | 21.98%
+Code                                     | 28804    | 769.45     | 21.34%
+Code                                     | 10656    | 624.59     | 17.69%
+Slack                                    | 6920     | 578.6      | 51.95%
+remoting_desktop                         | 15680    | 565.11     | 16.84%
+Code                                     | 28300    | 500.31     | 129.45%
+Code                                     | 32008    | 478.66     | 8.23%
+explorer                                 | 8688     | 458.61     | 43.22%
+Discord                                  | 16396    | 444.29     | 54.83%
+Code                                     | 28048    | 356.67     | 69.92%
+Creative Cloud UI Helper                 | 23048    | 350.38     | 15.98%
+Slack                                    | 20284    | 337.81     | 182.08%
+
+[ RUNNING SERVICES ]
+----------------------------------------------------------------------------------------------------
+Total Services Running: 30
+
+
+[ CURRENT SYSTEM METRICS ]
+----------------------------------------------------------------------------------------------------
+Memory Usage: 21.8% (Available: 74979 MB / Total: 95886.02 MB)
+CPU Usage: 2%
+Timestamp: 2026-01-30 19:32:15.064
+
+[ ANOMALY LOGS IN CRASHLOGS FOLDER ]
+----------------------------------------------------------------------------------------------------
+No anomalies detected yet.

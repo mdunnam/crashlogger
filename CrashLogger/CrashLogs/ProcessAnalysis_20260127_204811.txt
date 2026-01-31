@@ -1,0 +1,481 @@
+﻿==================================================================================================
+RUNNING PROCESS ANALYSIS REPORT
+Generated: 2026-01-27 20:48:11
+Total Processes: 296
+==================================================================================================
+
+[ SUMMARY ]
+  Windows System Processes: 208
+  Third-Party Applications: 82
+  Unknown/Suspicious: 4
+  HIGH RISK: 2
+  Processes to Check: 17
+
+[ âš ï¸  HIGH RISK PROCESSES - INVESTIGATE THESE ]
+----------------------------------------------------------------------------------------------------
+
+PROCESS: CodeSetup-stable-c9d77990917f3102ada88be140d28b038d1dd7c7 (PID: 7536)
+  Status: âš ï¸ SUSPICIOUS - Running from Temp folder
+  Path: C:\Users\mdunn\AppData\Local\Temp\vscode-stable-user-x64\CodeSetup-stable-c9d77990917f3102ada88be140d28b038d1dd7c7.exe
+  Company: Microsoft Corporation                                       
+  Memory: 13.11 MB
+
+
+PROCESS: CodeSetup-stable-c9d77990917f3102ada88be140d28b038d1dd7c7.tmp (PID: 15064)
+  Status: âš ï¸ SUSPICIOUS - Running from Temp folder
+  Path: C:\Users\mdunn\AppData\Local\Temp\is-ULM7G.tmp\CodeSetup-stable-c9d77990917f3102ada88be140d28b038d1dd7c7.tmp
+  Company: Microsoft Corporation                                       
+  Memory: 46.34 MB
+
+
+[ ? SUSPICIOUS PROCESSES - VERIFY THESE ]
+----------------------------------------------------------------------------------------------------
+
+PROCESS: InstallHelper (PID: 5844)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\Maxon\Services\InstallHelper.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 25.45 MB
+
+
+PROCESS: AsusUpdateCheck (PID: 5512)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\WINDOWS\System32\AsusUpdateCheck.exe
+  Company: Unknown
+  Description: WPBT_with_Universal_LAN_20231228_I226only_V1.1.4.42
+  Memory: 11.46 MB
+
+
+PROCESS: EpicWebHelper (PID: 20036)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\EpicWebHelper.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 39.14 MB
+
+
+PROCESS: gk (PID: 33144)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Users\mdunn\AppData\Local\GitKrakenCLI\gk.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 28.46 MB
+
+
+PROCESS: pet (PID: 13412)
+  Status: ? Unknown origin - verify if legitimate
+  Path: c:\Users\mdunn\.vscode\extensions\ms-python.python-2026.0.0-win32-x64\python-env-tools\bin\pet.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 7.15 MB
+
+
+PROCESS: pet (PID: 16260)
+  Status: ? Unknown origin - verify if legitimate
+  Path: c:\Users\mdunn\.vscode\extensions\ms-python.python-2026.0.0-win32-x64\python-env-tools\bin\pet.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 7.09 MB
+
+
+PROCESS: crashpad_handler (PID: 21888)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\Google\Drive File Stream\120.0.1.0\crashpad_handler.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 8.33 MB
+
+
+PROCESS: pet (PID: 12408)
+  Status: ? Unknown origin - verify if legitimate
+  Path: c:\Users\mdunn\.vscode\extensions\ms-python.python-2026.0.0-win32-x64\python-env-tools\bin\pet.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 7.31 MB
+
+
+PROCESS: nvcontainer (PID: 5388)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 43.96 MB
+
+
+PROCESS: EpicWebHelper (PID: 19316)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\EpicWebHelper.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 88.18 MB
+
+
+PROCESS: NVDisplay.Container (PID: 4268)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\Display.NvContainer\NVDisplay.Container.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 70.92 MB
+
+
+PROCESS: EpicWebHelper (PID: 20044)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\EpicWebHelper.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 377.59 MB
+
+
+PROCESS: nvcontainer (PID: 9428)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 96.85 MB
+
+
+PROCESS: EpicWebHelper (PID: 19800)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\EpicWebHelper.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 48.54 MB
+
+
+PROCESS: nvcontainer (PID: 3412)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 46.69 MB
+
+
+PROCESS: NVDisplay.Container (PID: 3304)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adc55ecfca814224\Display.NvContainer\NVDisplay.Container.exe
+  Company: Unknown
+  Description: N/A
+  Memory: 60.92 MB
+
+
+PROCESS: CoreSync (PID: 12616)
+  Status: ? Unknown origin - verify if legitimate
+  Path: C:\Program Files (x86)\Adobe\Adobe Sync\CoreSync\CoreSync.exe
+  Company: Unknown
+  Description: Adobe Content Synchronizer
+  Memory: 54.87 MB
+
+
+[ THIRD-PARTY SOFTWARE ]
+----------------------------------------------------------------------------------------------------
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 24020, 534.89 MB) - Slack
+
+
+Discord Inc.
+  â€¢ Discord (PID: 18548, 469.79 MB) - Discord
+
+
+Unknown
+  â€¢ EpicWebHelper (PID: 20044, 377.59 MB) - N/A
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 21440, 374.78 MB) - Steam Client WebHelper
+
+
+Unknown
+  â€¢ Secure System (PID: 428, 334.99 MB) - N/A
+
+
+Adobe Inc.
+  â€¢ Creative Cloud UI Helper (PID: 28596, 332.74 MB) - Creative Cloud UI Helper
+
+
+Unknown
+  â€¢ MsMpEng (PID: 5300, 321.93 MB) - N/A
+
+
+Epic Games, Inc.
+  â€¢ EpicGamesLauncher (PID: 18336, 297.81 MB) - Unreal Engine
+
+
+Discord Inc.
+  â€¢ Discord (PID: 17480, 272.6 MB) - Discord
+
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 23576, 229.78 MB) - Slack
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 20004, 167.08 MB) - Steam Client WebHelper
+
+
+Adobe Inc.
+  â€¢ Adobe Desktop Service (PID: 28644, 165.84 MB) - Adobe Creative Cloud
+
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 23464, 157.94 MB) - Slack
+
+
+Advanced Micro Devices, Inc.
+  â€¢ AMDRSServ (PID: 25936, 156.6 MB) - Radeon Settings
+
+
+Discord Inc.
+  â€¢ Discord (PID: 16492, 155.02 MB) - Discord
+
+
+Advanced Micro Devices, Inc.
+  â€¢ AMDRSSrcExt (PID: 26240, 133.57 MB) - Radeon Settings
+
+
+Adobe Inc.
+  â€¢ Creative Cloud (PID: 10468, 127.9 MB) - Creative Cloud Desktop
+
+
+1Password
+  â€¢ 1Password (PID: 27092, 122.37 MB) - 1Password
+
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 24780, 118.04 MB) - Slack
+
+
+Adobe Inc.
+  â€¢ Creative Cloud UI Helper (PID: 11656, 115.38 MB) - Creative Cloud UI Helper
+
+
+Node.js
+  â€¢ node (PID: 17644, 113.62 MB) - Node.js
+  â€¢ node (PID: 14680, 108.58 MB) - Node.js
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 24608, 99.47 MB) - Steam Client WebHelper
+  â€¢ steam (PID: 18772, 98 MB) - Steam
+
+
+Unknown
+  â€¢ nvcontainer (PID: 9428, 96.85 MB) - N/A
+
+
+Google LLC.
+  â€¢ GoogleDriveFS (PID: 21928, 94.25 MB) - Google Drive
+
+
+Unknown
+  â€¢ EpicWebHelper (PID: 19316, 88.18 MB) - N/A
+
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 24788, 87.41 MB) - Slack
+
+
+Discord Inc.
+  â€¢ Discord (PID: 28628, 86.41 MB) - Discord
+
+
+Maxon Computer GmbH
+  â€¢ Red Giant Service (PID: 6212, 81.58 MB) - Red Giant Service
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 20400, 76.8 MB) - Steam Client WebHelper
+
+
+1Password
+  â€¢ 1Password (PID: 27672, 73.05 MB) - 1Password
+
+
+Advanced Micro Devices, Inc.
+  â€¢ RadeonSoftware (PID: 24748, 70.88 MB) - AMD Software
+
+
+Discord Inc.
+  â€¢ Discord (PID: 17516, 59.01 MB) - Discord
+
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 23592, 57.49 MB) - Slack
+
+
+Unknown
+  â€¢ CoreSync (PID: 12616, 54.87 MB) - CoreSync
+  â€¢ Registry (PID: 472, 54.62 MB) - N/A
+  â€¢ EpicWebHelper (PID: 19800, 48.54 MB) - N/A
+  â€¢ nvcontainer (PID: 3412, 46.69 MB) - N/A
+  â€¢ nvcontainer (PID: 5388, 43.96 MB) - N/A
+
+
+1Password
+  â€¢ 1Password (PID: 27680, 43.11 MB) - 1Password
+
+
+Adobe Inc.
+  â€¢ Creative Cloud Helper (PID: 29272, 42.18 MB) - Creative Cloud Desktop
+
+
+Unknown
+  â€¢ EpicWebHelper (PID: 20036, 39.14 MB) - N/A
+
+
+Slack Technologies Inc.
+  â€¢ Slack (PID: 23452, 37.03 MB) - Slack
+
+
+Adobe Inc.
+  â€¢ Creative Cloud UI Helper (PID: 27436, 36.04 MB) - Creative Cloud UI Helper
+
+
+Discord Inc.
+  â€¢ Discord (PID: 17336, 35.59 MB) - Discord
+
+
+WireGuard LLC
+  â€¢ wireguard (PID: 2484, 32.97 MB) - WireGuard
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 20748, 31.45 MB) - Steam Client WebHelper
+
+
+Unknown
+  â€¢ MpDefenderCoreService (PID: 5440, 29.2 MB) - N/A
+  â€¢ InstallHelper (PID: 5844, 25.45 MB) - N/A
+
+
+Google LLC
+  â€¢ remoting_host (PID: 6760, 24.96 MB) - Chrome Remote Desktop
+
+
+Adobe Inc.
+  â€¢ Creative Cloud UI Helper (PID: 27464, 23.92 MB) - Creative Cloud UI Helper
+
+
+Unknown
+  â€¢ SecurityHealthService (PID: 6188, 23.8 MB) - N/A
+
+
+Side Effects Software Inc.
+  â€¢ hserver (PID: 6172, 23.39 MB) - N/A
+  â€¢ sesinetd (PID: 5540, 22.76 MB) - N/A
+
+
+Google LLC.
+  â€¢ GoogleDriveFS (PID: 21852, 22.03 MB) - Google Drive
+
+
+WireGuard LLC
+  â€¢ wireguard (PID: 5412, 21.61 MB) - WireGuard
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 20776, 20.36 MB) - Steam Client WebHelper
+  â€¢ steamservice (PID: 20080, 18.61 MB) - Steam Client Service
+
+
+Unknown
+  â€¢ NisSrv (PID: 10004, 15.62 MB) - N/A
+
+
+Discord Inc.
+  â€¢ DiscordSystemHelper (PID: 3424, 14.87 MB) - Discord System Helper
+  â€¢ DiscordSystemHelper (PID: 15892, 14.34 MB) - Discord System Helper
+
+
+Google LLC
+  â€¢ remoting_host (PID: 5236, 14.25 MB) - Chrome Remote Desktop
+
+
+Valve Corporation
+  â€¢ steamwebhelper (PID: 20220, 14.16 MB) - Steam Client WebHelper
+
+
+Adobe Inc.
+  â€¢ AdobeIPCBroker (PID: 27992, 13.29 MB) - Adobe IPC Broker
+  â€¢ AdobeUpdateService (PID: 5360, 13.04 MB) - Adobe Update Service
+
+
+Advanced Micro Devices, Inc.
+  â€¢ cncmd (PID: 25604, 8.91 MB) - Radeon Software
+
+
+Unknown
+  â€¢ crashpad_handler (PID: 21888, 8.33 MB) - N/A
+  â€¢ LsaIso (PID: 2012, 4.33 MB) - N/A
+  â€¢ NgcIso (PID: 9284, 4.25 MB) - N/A
+
+
+ASUSTeK COMPUTER INC.
+  â€¢ ASUS DriverHub (PID: 11780, 4.07 MB) - ASUS DriverHub
+
+
+Adobe Inc.
+  â€¢ AdobeNotificationClient (PID: 30560, 4.06 MB) - Adobe Notification Client
+
+
+Adobe Systems Incorporated
+  â€¢ CCLibrary (PID: 3376, 3.94 MB) - CCLibraries
+
+
+Adobe Inc.
+  â€¢ CCXProcess (PID: 15476, 3.83 MB) - CCXProcess
+
+
+ASUSTeK COMPUTER INC.
+  â€¢ ADU (PID: 4220, 3.58 MB) - ASUS DriverHub
+
+
+Unknown
+  â€¢ System (PID: 4, 3.34 MB) - N/A
+
+
+Advanced Micro Devices, Inc.
+  â€¢ amdow (PID: 26232, 3 MB) - Radeon Settings
+
+
+BraveSoftware Inc.
+  â€¢ BraveCrashHandler (PID: 5632, 2.46 MB) - BraveSoftware Update
+  â€¢ BraveCrashHandler64 (PID: 5676, 2.27 MB) - BraveSoftware Update
+
+
+Unknown
+  â€¢ smss (PID: 1052, 1.64 MB) - N/A
+  â€¢ Idle (PID: 0, 0.01 MB) - N/A
+  â€¢ Memory Compression (PID: 3880, 0 MB) - N/A
+
+
+[ WINDOWS SYSTEM PROCESSES ]
+----------------------------------------------------------------------------------------------------
+Total Windows processes: 208
+
+  â€¢ dwm (PID: 2448, 1173.55 MB)
+  â€¢ Code (PID: 10260, 819.75 MB)
+  â€¢ Code (PID: 5612, 777.11 MB)
+  â€¢ Code (PID: 30192, 745.1 MB)
+  â€¢ Code (PID: 35140, 636.9 MB)
+  â€¢ Code (PID: 34364, 486.79 MB)
+  â€¢ explorer (PID: 8612, 386.2 MB)
+  â€¢ Code (PID: 35040, 364.24 MB)
+  â€¢ Code (PID: 33520, 327.69 MB)
+  â€¢ Code (PID: 2436, 323.31 MB)
+  â€¢ Code (PID: 2772, 315.98 MB)
+  â€¢ Code (PID: 22552, 303.93 MB)
+  â€¢ OneDrive (PID: 10212, 270.34 MB)
+  â€¢ SystemSettings (PID: 16420, 198 MB)
+  â€¢ Code (PID: 31844, 196.72 MB)
+  â€¢ Code (PID: 6192, 170.41 MB)
+  â€¢ powershell (PID: 16080, 167.76 MB)
+  â€¢ Code (PID: 10432, 167.37 MB)
+  â€¢ StartMenuExperienceHost (PID: 11832, 163.04 MB)
+  â€¢ SearchHost (PID: 12176, 154.52 MB)
+  â€¢ Code (PID: 14028, 151.84 MB)
+  â€¢ Code (PID: 10580, 146.78 MB)
+  â€¢ M365Copilot (PID: 25412, 146.76 MB)
+  â€¢ msedgewebview2 (PID: 22128, 128.84 MB)
+  â€¢ Code (PID: 4544, 126.46 MB)

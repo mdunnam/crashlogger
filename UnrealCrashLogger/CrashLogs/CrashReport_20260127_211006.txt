@@ -1,0 +1,109 @@
+﻿==================================================================================================
+CRASH DIAGNOSTICS REPORT
+Generated: 2026-01-27 21:10:06
+==================================================================================================
+
+[ RECENT CRITICAL EVENTS - Last 24 Hours ]
+----------------------------------------------------------------------------------------------------
+[ERROR] 01/27/2026 21:02:39 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 21:02:38 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 21:02:26 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 21:02:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 21:02:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 20:54:35 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 20:54:34 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 20:54:02 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 20:54:02 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 20:00:38 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 20:00:38 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 20:00:26 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 20:00:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 17:52:27 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 17:52:27 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 17:52:15 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 17:52:15 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 16:44:33 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 16:44:32 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 16:44:20 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+
+[ SUSPICIOUS DRIVER UPDATES - Last 7 Days ]
+----------------------------------------------------------------------------------------------------
+WARNING: Recently modified drivers are common crash culprits!
+
+No recent driver updates found (good sign!).
+
+
+[ TOP MEMORY-CONSUMING PROCESSES ]
+----------------------------------------------------------------------------------------------------
+Format: Process Name | PID | Memory (MB) | CPU %
+
+dwm                                      | 2392     | 1379.55    | 21.48%
+Code                                     | 6332     | 902.89     | 12.28%
+Code                                     | 9696     | 874.75     | 14.55%
+Code                                     | 2340     | 792.78     | 10.16%
+Code                                     | 34112    | 720.36     | 11.31%
+Code                                     | 34288    | 672.63     | 7.94%
+Code                                     | 31364    | 655.23     | 15.95%
+explorer                                 | 9504     | 482.24     | 21.69%
+Slack                                    | 22628    | 470.68     | 39.09%
+Code                                     | 31448    | 445.29     | 15.09%
+MsMpEng                                  | 5372     | 434.71     | 53.61%
+Discord                                  | 21672    | 427.52     | 11.36%
+Code                                     | 33712    | 396.89     | 7.41%
+Code                                     | 31400    | 384.43     | 10.53%
+steamwebhelper                           | 20248    | 375.56     | 3.75%
+
+[ RUNNING SERVICES ]
+----------------------------------------------------------------------------------------------------
+Total Services Running: 30
+
+
+[ CURRENT SYSTEM METRICS ]
+----------------------------------------------------------------------------------------------------
+Memory Usage: 22.02% (Available: 74771.84 MB / Total: 95886.02 MB)
+CPU Usage: 0%
+Timestamp: 2026-01-27 21:10:07.818
+
+[ ANOMALY LOGS IN CRASHLOGS FOLDER ]
+----------------------------------------------------------------------------------------------------
+No anomalies detected yet.

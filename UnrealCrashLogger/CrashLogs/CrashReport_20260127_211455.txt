@@ -1,0 +1,198 @@
+﻿==================================================================================================
+CRASH DIAGNOSTICS REPORT
+Generated: 2026-01-27 21:14:55
+==================================================================================================
+
+[ BLUE SCREEN OF DEATH (BSOD) ANALYSIS - Last 24 Hours ]
+----------------------------------------------------------------------------------------------------
+CRITICAL: 6 BSOD event(s) detected!
+
+[BUGCHECK] 01/27/2026 21:02:38
+  Bugcheck Code: 0x00020001
+  Minidump: C:\WINDOWS\Minidump\012726-16421-01.dmp.
+  Description: HYPERVISOR_ERROR - Virtualization issue
+
+[BUGCHECK] 01/27/2026 20:54:34
+  Bugcheck Code: 0x0000003b
+  Minidump: C:\WINDOWS\Minidump\012726-36359-01.dmp.
+  Description: SYSTEM_SERVICE_EXCEPTION - Driver crash
+
+[BUGCHECK] 01/27/2026 20:00:38
+  Bugcheck Code: 0x0000000a
+  Minidump: C:\WINDOWS\Minidump\012726-16312-01.dmp.
+  Description: IRQL_NOT_LESS_OR_EQUAL - Bad driver or hardware
+
+[BUGCHECK] 01/27/2026 17:52:27
+  Bugcheck Code: 0x0000000a
+  Minidump: C:\WINDOWS\Minidump\012726-16375-01.dmp.
+  Description: IRQL_NOT_LESS_OR_EQUAL - Bad driver or hardware
+
+[BUGCHECK] 01/27/2026 16:44:32
+  Bugcheck Code: 0x00000050
+  Minidump: C:\WINDOWS\Minidump\012726-16562-01.dmp.
+  Description: PAGE_FAULT_IN_NONPAGED_AREA - Bad driver or RAM
+
+[BUGCHECK] 01/26/2026 21:46:03
+  Bugcheck Code: 0x0000003b
+  Minidump: C:\WINDOWS\Minidump\012626-23468-01.dmp.
+  Description: SYSTEM_SERVICE_EXCEPTION - Driver crash
+
+
+[ RECENT CRITICAL EVENTS - Last 24 Hours ]
+----------------------------------------------------------------------------------------------------
+[ERROR] 01/27/2026 21:02:39 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 21:02:38 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 21:02:26 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 21:02:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 21:02:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 20:54:35 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 20:54:34 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 20:54:02 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 20:54:02 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 20:00:38 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 20:00:38 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 20:00:26 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 20:00:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 17:52:27 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 17:52:27 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 17:52:15 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 17:52:15 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 16:44:33 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 16:44:32 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 16:44:20 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+
+[ DRIVER ANALYSIS - Recently Updated (Last 14 Days) ]
+----------------------------------------------------------------------------------------------------
+WARNING: Recently modified drivers are common crash culprits!
+
+** NVIDIA DRIVERS (Common crash cause) **
+  DRIVER: nvhda64v.sys
+    Modified: 01/20/2026 09:42:18
+    State: Running
+    Size: 0.12 MB
+
+  DRIVER: nvvad64v.sys
+    Modified: 01/16/2026 10:37:57
+    State: Running
+    Size: 0.06 MB
+
+** GRAPHICS DRIVERS **
+  DRIVER: dxgkrnl.sys
+    Modified: 01/14/2026 01:15:31
+    State: Running
+
+  DRIVER: dxgmms2.sys
+    Modified: 01/14/2026 01:15:30
+    State: Unknown
+
+  DRIVER: dxgmms1.sys
+    Modified: 01/14/2026 01:15:30
+    State: Unknown
+
+** NETWORK DRIVERS **
+  DRIVER: afd.sys
+    Modified: 01/14/2026 01:15:32
+    State: Running
+
+  DRIVER: nsiproxy.sys
+    Modified: 01/14/2026 01:15:32
+    State: Running
+
+  DRIVER: tcpip.sys
+    Modified: 01/14/2026 01:15:32
+    State: Running Stopped
+
+  DRIVER: netadaptercx.sys
+    Modified: 01/14/2026 01:15:30
+    State: Running
+
+  DRIVER: netvsc.sys
+    Modified: 01/14/2026 01:15:28
+    State: Stopped
+
+Total drivers updated: 27
+
+[ MEMORY DIAGNOSTICS ]
+----------------------------------------------------------------------------------------------------
+Total RAM: 96 GB
+Memory Modules: 2
+Memory Speed: 4800 MHz
+Manufacturer: Kingston
+Part Numbers: KF564C32-48                   , KF564C32-48                   
+Memory Diagnostic Events: 0
+
+
+[ TOP MEMORY-CONSUMING PROCESSES ]
+----------------------------------------------------------------------------------------------------
+Format: Process Name | PID | Memory (MB) | CPU %
+
+dwm                                      | 2392     | 1207.4     | 38.16%
+Code                                     | 35792    | 848.67     | 9.19%
+Code                                     | 9696     | 773.05     | 16.75%
+Code                                     | 6332     | 744.14     | 14.17%
+Code                                     | 31364    | 523.8      | 24.53%
+Code                                     | 34112    | 502.05     | 12.34%
+Slack                                    | 22628    | 501.05     | 42.73%
+explorer                                 | 9504     | 488.22     | 30.53%
+Code                                     | 34288    | 482.09     | 8.64%
+Discord                                  | 21672    | 423.95     | 15.2%
+EpicWebHelper                            | 22672    | 375.37     | 5.66%
+steamwebhelper                           | 20248    | 374.08     | 3.83%
+Code                                     | 4124     | 337.55     | 18.98%
+Secure System                            | 428      | 335.98     | 0%
+Code                                     | 33712    | 319.27     | 7.97%
+
+[ RUNNING SERVICES ]
+----------------------------------------------------------------------------------------------------
+Total Services Running: 30
+
+
+[ CURRENT SYSTEM METRICS ]
+----------------------------------------------------------------------------------------------------
+Memory Usage: 21.38% (Available: 75386.18 MB / Total: 95886.02 MB)
+CPU Usage: 12%
+Timestamp: 2026-01-27 21:15:00.643
+
+[ ANOMALY LOGS IN CRASHLOGS FOLDER ]
+----------------------------------------------------------------------------------------------------
+No anomalies detected yet.

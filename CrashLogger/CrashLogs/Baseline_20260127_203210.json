@@ -1,0 +1,1566 @@
+﻿{
+    "RunningServices":  [
+                            {
+                                "Name":  "AdobeUpdateService",
+                                "DisplayName":  "AdobeUpdateService",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AMD Crash Defender Service",
+                                "DisplayName":  "AMD Crash Defender Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AMD External Events Utility",
+                                "DisplayName":  "AMD External Events Utility",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AmdAppCompatSvc",
+                                "DisplayName":  "AMD Application Compatibility Database Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AmdPpkgSvc",
+                                "DisplayName":  "AMD Provisioning Packages Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AppIDSvc",
+                                "DisplayName":  "Application Identity",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Appinfo",
+                                "DisplayName":  "Application Information",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AppXSvc",
+                                "DisplayName":  "AppX Deployment Service (AppXSVC)",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AsusUpdateCheck",
+                                "DisplayName":  "AsusUpdateCheck",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "AudioEndpointBuilder",
+                                "DisplayName":  "Windows Audio Endpoint Builder",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Audiosrv",
+                                "DisplayName":  "Windows Audio",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "BFE",
+                                "DisplayName":  "Base Filtering Engine",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "BrokerInfrastructure",
+                                "DisplayName":  "Background Tasks Infrastructure Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "camsvc",
+                                "DisplayName":  "Capability Access Manager Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "cbdhsvc_5c6662",
+                                "DisplayName":  "Clipboard User Service_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CDPSvc",
+                                "DisplayName":  "Connected Devices Platform Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CDPUserSvc_5c6662",
+                                "DisplayName":  "Connected Devices Platform User Service_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "chromoting",
+                                "DisplayName":  "Chrome Remote Desktop Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "ClipSVC",
+                                "DisplayName":  "Client License Service (ClipSVC)",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CoreMessagingRegistrar",
+                                "DisplayName":  "CoreMessaging",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "CryptSvc",
+                                "DisplayName":  "Cryptographic Services",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DcomLaunch",
+                                "DisplayName":  "DCOM Server Process Launcher",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DeviceAssociationService",
+                                "DisplayName":  "Device Association Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Dhcp",
+                                "DisplayName":  "DHCP Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DiagTrack",
+                                "DisplayName":  "Connected User Experiences and Telemetry",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DispBrokerDesktopSvc",
+                                "DisplayName":  "Display Policy Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Dnscache",
+                                "DisplayName":  "DNS Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DoSvc",
+                                "DisplayName":  "Delivery Optimization",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DPS",
+                                "DisplayName":  "Diagnostic Policy Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "DusmSvc",
+                                "DisplayName":  "Data Usage",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "EventLog",
+                                "DisplayName":  "Windows Event Log",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "EventSystem",
+                                "DisplayName":  "COM+ Event System",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "FontCache",
+                                "DisplayName":  "Windows Font Cache Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "gpsvc",
+                                "DisplayName":  "Group Policy Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "hidserv",
+                                "DisplayName":  "Human Interface Device Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "HoudiniLicenseServer",
+                                "DisplayName":  "HoudiniLicenseServer",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "HoudiniServer",
+                                "DisplayName":  "HoudiniServer",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "HvHost",
+                                "DisplayName":  "HV Host Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "InstallService",
+                                "DisplayName":  "Microsoft Store Install Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "InventorySvc",
+                                "DisplayName":  "Inventory and Compatibility Appraisal service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "iphlpsvc",
+                                "DisplayName":  "IP Helper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "KeyIso",
+                                "DisplayName":  "CNG Key Isolation",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LanmanServer",
+                                "DisplayName":  "Server",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LanmanWorkstation",
+                                "DisplayName":  "Workstation",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "lfsvc",
+                                "DisplayName":  "Geolocation Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LicenseManager",
+                                "DisplayName":  "Windows License Manager Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "lmhosts",
+                                "DisplayName":  "TCP/IP NetBIOS Helper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "logi_lamparray_service",
+                                "DisplayName":  "Logitech LampArray Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "LSM",
+                                "DisplayName":  "Local Session Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Maxon Install Helper",
+                                "DisplayName":  "Maxon Install Helper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "MDCoreSvc",
+                                "DisplayName":  "Microsoft Defender Core Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "mpssvc",
+                                "DisplayName":  "Windows Defender Firewall",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "MTKBTSVC",
+                                "DisplayName":  "MTKBTSVC",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NcbService",
+                                "DisplayName":  "Network Connection Broker",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "netprofm",
+                                "DisplayName":  "Network List Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NgcCtnrSvc",
+                                "DisplayName":  "Microsoft Passport Container",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NgcSvc",
+                                "DisplayName":  "Microsoft Passport",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NPSMSvc_5c6662",
+                                "DisplayName":  "Now Playing Session Manager Service_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "nsi",
+                                "DisplayName":  "Network Store Interface Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NvContainerLocalSystem",
+                                "DisplayName":  "NVIDIA LocalSystem Container",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "NVDisplay.ContainerLocalSystem",
+                                "DisplayName":  "NVIDIA Display Container LS",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "OneSyncSvc_5c6662",
+                                "DisplayName":  "Sync Host_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "PcaSvc",
+                                "DisplayName":  "Program Compatibility Assistant Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "PenService_5c6662",
+                                "DisplayName":  "PenService_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "PlugPlay",
+                                "DisplayName":  "Plug and Play",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Power",
+                                "DisplayName":  "Power",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "ProfSvc",
+                                "DisplayName":  "User Profile Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Red Giant Service",
+                                "DisplayName":  "Red Giant Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RmSvc",
+                                "DisplayName":  "Radio Management Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RpcEptMapper",
+                                "DisplayName":  "RPC Endpoint Mapper",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RpcSs",
+                                "DisplayName":  "Remote Procedure Call (RPC)",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "RtkAudioUniversalService",
+                                "DisplayName":  "Realtek Audio Universal Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SamSs",
+                                "DisplayName":  "Security Accounts Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Schedule",
+                                "DisplayName":  "Task Scheduler",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "seclogon",
+                                "DisplayName":  "Secondary Logon",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SecurityHealthService",
+                                "DisplayName":  "Windows Security Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SENS",
+                                "DisplayName":  "System Event Notification Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "ShellHWDetection",
+                                "DisplayName":  "Shell Hardware Detection",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "smphost",
+                                "DisplayName":  "Microsoft Storage Spaces SMP",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Spooler",
+                                "DisplayName":  "Print Spooler",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SSDPSRV",
+                                "DisplayName":  "SSDP Discovery",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "StateRepository",
+                                "DisplayName":  "State Repository Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Steam Client Service",
+                                "DisplayName":  "Steam Client Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "StorSvc",
+                                "DisplayName":  "Storage Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SysMain",
+                                "DisplayName":  "SysMain",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "SystemEventsBroker",
+                                "DisplayName":  "System Events Broker",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TextInputManagementService",
+                                "DisplayName":  "Text Input Management Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Themes",
+                                "DisplayName":  "Themes",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TimeBrokerSvc",
+                                "DisplayName":  "Time Broker",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TokenBroker",
+                                "DisplayName":  "Web Account Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TrkWks",
+                                "DisplayName":  "Distributed Link Tracking Client",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "TrustedInstaller",
+                                "DisplayName":  "Windows Modules Installer",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "UdkUserSvc_5c6662",
+                                "DisplayName":  "Udk User Service_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "UserManager",
+                                "DisplayName":  "User Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "UsoSvc",
+                                "DisplayName":  "Update Orchestrator Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "VaultSvc",
+                                "DisplayName":  "Credential Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Wcmsvc",
+                                "DisplayName":  "Windows Connection Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WdiSystemHost",
+                                "DisplayName":  "Diagnostic System Host",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WdNisSvc",
+                                "DisplayName":  "Microsoft Defender Antivirus Network Inspection Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "webthreatdefusersvc_5c6662",
+                                "DisplayName":  "Web Threat Defense User Service_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "whesvc",
+                                "DisplayName":  "Windows Health and Optimized Experiences",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WinDefend",
+                                "DisplayName":  "Microsoft Defender Antivirus Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WinHttpAutoProxySvc",
+                                "DisplayName":  "WinHTTP Web Proxy Auto-Discovery Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "Winmgmt",
+                                "DisplayName":  "Windows Management Instrumentation",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WireGuardManager",
+                                "DisplayName":  "WireGuard Manager",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WlanSvc",
+                                "DisplayName":  "WLAN AutoConfig",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "wlidsvc",
+                                "DisplayName":  "Microsoft Account Sign-in Assistant",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WpnService",
+                                "DisplayName":  "Windows Push Notifications System Service",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WpnUserService_5c6662",
+                                "DisplayName":  "Windows Push Notifications User Service_5c6662",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WSAIFabricSvc",
+                                "DisplayName":  "WSAIFabricSvc",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "wscsvc",
+                                "DisplayName":  "Security Center",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "WSearch",
+                                "DisplayName":  "Windows Search",
+                                "Status":  4
+                            },
+                            {
+                                "Name":  "wuauserv",
+                                "DisplayName":  "Windows Update",
+                                "Status":  4
+                            }
+                        ],
+    "TopProcesses":  [
+                         {
+                             "Name":  "dwm",
+                             "Id":  2448,
+                             "MemoryMB":  1153.99,
+                             "CPUPercent":  41.69
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  10260,
+                             "MemoryMB":  790.92,
+                             "CPUPercent":  10.02
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  5612,
+                             "MemoryMB":  775.74,
+                             "CPUPercent":  13.42
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  30192,
+                             "MemoryMB":  744.68,
+                             "CPUPercent":  11.78
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  35140,
+                             "MemoryMB":  636.84,
+                             "CPUPercent":  18.16
+                         },
+                         {
+                             "Name":  "Slack",
+                             "Id":  24020,
+                             "MemoryMB":  492.83,
+                             "CPUPercent":  20.77
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  34364,
+                             "MemoryMB":  486.54,
+                             "CPUPercent":  11.45
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  18548,
+                             "MemoryMB":  440.46,
+                             "CPUPercent":  16.3
+                         },
+                         {
+                             "Name":  "explorer",
+                             "Id":  8612,
+                             "MemoryMB":  382.34,
+                             "CPUPercent":  22.78
+                         },
+                         {
+                             "Name":  "EpicWebHelper",
+                             "Id":  20044,
+                             "MemoryMB":  376.42,
+                             "CPUPercent":  5.41
+                         },
+                         {
+                             "Name":  "steamwebhelper",
+                             "Id":  21440,
+                             "MemoryMB":  375.94,
+                             "CPUPercent":  4.05
+                         },
+                         {
+                             "Name":  "MsMpEng",
+                             "Id":  5300,
+                             "MemoryMB":  354.53,
+                             "CPUPercent":  54.56
+                         },
+                         {
+                             "Name":  "Secure System",
+                             "Id":  428,
+                             "MemoryMB":  334.99,
+                             "CPUPercent":  0
+                         },
+                         {
+                             "Name":  "Creative Cloud UI Helper",
+                             "Id":  28596,
+                             "MemoryMB":  334.71,
+                             "CPUPercent":  12.44
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  2436,
+                             "MemoryMB":  330.52,
+                             "CPUPercent":  23.81
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  35040,
+                             "MemoryMB":  328.56,
+                             "CPUPercent":  31.06
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  33520,
+                             "MemoryMB":  327.23,
+                             "CPUPercent":  2.61
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  2772,
+                             "MemoryMB":  315.9,
+                             "CPUPercent":  9.12
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  22552,
+                             "MemoryMB":  315.3,
+                             "CPUPercent":  19.34
+                         },
+                         {
+                             "Name":  "EpicGamesLauncher",
+                             "Id":  18336,
+                             "MemoryMB":  298.11,
+                             "CPUPercent":  11.81
+                         },
+                         {
+                             "Name":  "OneDrive",
+                             "Id":  10212,
+                             "MemoryMB":  264.63,
+                             "CPUPercent":  5.55
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  17480,
+                             "MemoryMB":  264.37,
+                             "CPUPercent":  6.3
+                         },
+                         {
+                             "Name":  "Code",
+                             "Id":  31844,
+                             "MemoryMB":  235.36,
+                             "CPUPercent":  19.75
+                         },
+                         {
+                             "Name":  "SystemSettings",
+                             "Id":  16420,
+                             "MemoryMB":  198.43,
+                             "CPUPercent":  7.91
+                         },
+                         {
+                             "Name":  "Discord",
+                             "Id":  16492,
+                             "MemoryMB":  171.95,
+                             "CPUPercent":  3.02
+                         }
+                     ],
+    "Timestamp":  "2026-01-27 20:32:09.302",
+    "RunningDrivers":  [
+                           {
+                               "Name":  "ACPI",
+                               "DisplayName":  "Microsoft ACPI Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "acpiex",
+                               "DisplayName":  "Microsoft ACPIEx Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AFD",
+                               "DisplayName":  "Ancillary Function Driver for Winsock",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "afunix",
+                               "DisplayName":  "afunix",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ahcache",
+                               "DisplayName":  "Application Compatibility Cache",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AmdAppCompat",
+                               "DisplayName":  "AMD Application Compatibility Database",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdfendr",
+                               "DisplayName":  "AMD Crash Defender Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdfendrmgr",
+                               "DisplayName":  "AMD Crash Defender Manager Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdgpio2",
+                               "DisplayName":  "AMD GPIO Client Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdgpio3",
+                               "DisplayName":  "AMD GPIO Client Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdi2c",
+                               "DisplayName":  "AMD I2C Controller Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AmdPpkg",
+                               "DisplayName":  "AMD Provisioning Packages",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AmdPPM",
+                               "DisplayName":  "AMD Processor Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdpsp",
+                               "DisplayName":  "AMD PSP Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amduw23g-195698-fece65a5",
+                               "DisplayName":  "amduw23g-195698-fece65a5",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "amdwps",
+                               "DisplayName":  "AMD Workload Profiling Scheduling Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AMDXE",
+                               "DisplayName":  "AMD Controller Emulation",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AppID",
+                               "DisplayName":  "AppID Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "applockerfltr",
+                               "DisplayName":  "Smartlocker Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "AtiHDAudioService",
+                               "DisplayName":  "AMD Function Driver for HD Audio Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bam",
+                               "DisplayName":  "Background Activity Moderator Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "BasicDisplay",
+                               "DisplayName":  "BasicDisplay",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "BasicRender",
+                               "DisplayName":  "BasicRender",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Beep",
+                               "DisplayName":  "Beep",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bfs",
+                               "DisplayName":  "Brokering File System",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bindflt",
+                               "DisplayName":  "Windows Bind Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "bowser",
+                               "DisplayName":  "Browser",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CDD",
+                               "DisplayName":  "Canonical Display Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "cdrom",
+                               "DisplayName":  "CD-ROM Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CimFS",
+                               "DisplayName":  "CimFS",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CldFlt",
+                               "DisplayName":  "Windows Cloud Files Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CLFS",
+                               "DisplayName":  "Common Log (CLFS)",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CNG",
+                               "DisplayName":  "CNG",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CompositeBus",
+                               "DisplayName":  "Composite Bus Enumerator Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "condrv",
+                               "DisplayName":  "Console Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "CSC",
+                               "DisplayName":  "Offline Files Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Dfsc",
+                               "DisplayName":  "DFS Namespace Client Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "disk",
+                               "DisplayName":  "Disk Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "DXGKrnl",
+                               "DisplayName":  "LDDM Graphics Subsystem",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "e2fnexpress",
+                               "DisplayName":  "Intel(R) PCI Express Network Connection NetAdapter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "EhStorClass",
+                               "DisplayName":  "Enhanced Storage Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ExecutionContext",
+                               "DisplayName":  "CPU Scheduler for High Performance I/O",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "fastfat",
+                               "DisplayName":  "FAT12/16/32 File System Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FileCrypt",
+                               "DisplayName":  "FileCrypt",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FileInfo",
+                               "DisplayName":  "File Information FS MiniFilter",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FltMgr",
+                               "DisplayName":  "FltMgr",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FTDIBUS",
+                               "DisplayName":  "USB Serial Converter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "FTSER2K",
+                               "DisplayName":  "USB Serial Port Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "fvevol",
+                               "DisplayName":  "BitLocker Drive Encryption Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "googledrivefs31931",
+                               "DisplayName":  "googledrivefs31931",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "GPIOClx0101",
+                               "DisplayName":  "Microsoft GPIO Class Extension Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "HDAudBus",
+                               "DisplayName":  "Microsoft UAA Bus Driver for High Definition Audio",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "HidUsb",
+                               "DisplayName":  "Microsoft HID Class Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "HTTP",
+                               "DisplayName":  "HTTP Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "hvservice",
+                               "DisplayName":  "Microsoft Hypervisor Service Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "intelpep",
+                               "DisplayName":  "Intel(R) Power Engine Plug-in Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "IntelPMT",
+                               "DisplayName":  "Intel(R) Platform Monitoring Technology Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "iorate",
+                               "DisplayName":  "Disk I/O Rate Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ITEUcmCxClient",
+                               "DisplayName":  "ITE UcmCx Client Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "kbdclass",
+                               "DisplayName":  "Keyboard Class Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "kbdhid",
+                               "DisplayName":  "Keyboard HID Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "kdnic",
+                               "DisplayName":  "Microsoft Kernel Debug Network Miniport",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "KSecDD",
+                               "DisplayName":  "KSecDD",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "KSecPkg",
+                               "DisplayName":  "KSecPkg",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "KslD",
+                               "DisplayName":  "KslD",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "ksthunk",
+                               "DisplayName":  "Kernel Streaming Thunks",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "lltdio",
+                               "DisplayName":  "Link-Layer Topology Discovery Mapper I/O Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "logi_lamparray",
+                               "DisplayName":  "Logitech LampArray Device Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "luafv",
+                               "DisplayName":  "UAC File Virtualization",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "MMCSS",
+                               "DisplayName":  "Multimedia Class Scheduler",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "monitor",
+                               "DisplayName":  "Microsoft Monitor Class Function Driver Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mouclass",
+                               "DisplayName":  "Mouse Class Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mouhid",
+                               "DisplayName":  "Mouse HID Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mountmgr",
+                               "DisplayName":  "Mount Point Manager",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mpsdrv",
+                               "DisplayName":  "Windows Defender Firewall Authorization Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mrxsmb",
+                               "DisplayName":  "SMB MiniRedirector Wrapper and Engine",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mrxsmb20",
+                               "DisplayName":  "SMB 2.0 MiniRedirector",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Msfs",
+                               "DisplayName":  "Msfs",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mshidkmdf",
+                               "DisplayName":  "Pass-through HID to KMDF Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "msisadrv",
+                               "DisplayName":  "msisadrv",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "MsLldp",
+                               "DisplayName":  "Microsoft Link-Layer Discovery Protocol",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "MsSecCore",
+                               "DisplayName":  "Microsoft Security Core Boot Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mssmbios",
+                               "DisplayName":  "Microsoft System Management BIOS Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "mtkwecx",
+                               "DisplayName":  "Mediatek PCI LE Extensible Wireless LAN Card Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Mup",
+                               "DisplayName":  "Mup",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NativeWifiP",
+                               "DisplayName":  "NativeWiFi Filter",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NDIS",
+                               "DisplayName":  "NDIS System Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NdisCap",
+                               "DisplayName":  "Microsoft NDIS Capture",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ndisuio",
+                               "DisplayName":  "NDIS Usermode I/O Protocol",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NdisVirtualBus",
+                               "DisplayName":  "Microsoft Virtual Network Adapter Enumerator",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ndu",
+                               "DisplayName":  "Windows Network Data Usage Monitoring Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NetAdapterCx",
+                               "DisplayName":  "Network Adapter WDF Class Extension Library",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NetBIOS",
+                               "DisplayName":  "NetBIOS Interface",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NetBT",
+                               "DisplayName":  "NetBT",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Npfs",
+                               "DisplayName":  "Npfs",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "npsvctrig",
+                               "DisplayName":  "Named pipe service trigger provider",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nsiproxy",
+                               "DisplayName":  "NSI Proxy Service Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ntfs",
+                               "DisplayName":  "Ntfs",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Null",
+                               "DisplayName":  "Null",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "NVHDA",
+                               "DisplayName":  "Service for NVIDIA High Definition Audio Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nvlddmkm",
+                               "DisplayName":  "nvlddmkm",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nvmedisk",
+                               "DisplayName":  "Microsoft NVMe disk driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "nvvad_WaveExtensible",
+                               "DisplayName":  "NVIDIA Virtual Audio Device (Wave Extensible) (WDM)",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "partmgr",
+                               "DisplayName":  "Partition driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "pci",
+                               "DisplayName":  "PCI Bus Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "pcw",
+                               "DisplayName":  "Performance Counters for Windows Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "pdc",
+                               "DisplayName":  "pdc",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "PEAUTH",
+                               "DisplayName":  "PEAUTH",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "PRM",
+                               "DisplayName":  "Microsoft PRM Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Psched",
+                               "DisplayName":  "QoS Packet Scheduler",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rdbss",
+                               "DisplayName":  "Redirected Buffering Sub System",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rdpbus",
+                               "DisplayName":  "Remote Desktop Device Redirector Bus Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rdyboost",
+                               "DisplayName":  "ReadyBoost",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rhproxy",
+                               "DisplayName":  "Resource Hub proxy driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rspndr",
+                               "DisplayName":  "Link-Layer Topology Discovery Responder",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "rt26cx21",
+                               "DisplayName":  "Realtek NetAdapter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "RtkUsbAD_2422",
+                               "DisplayName":  "Realtek USB Audio Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "spaceport",
+                               "DisplayName":  "Storage Spaces Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "SpbCx",
+                               "DisplayName":  "Simple Peripheral Bus Support Library",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "srv2",
+                               "DisplayName":  "Server SMB 2.xxx Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "srvnet",
+                               "DisplayName":  "srvnet",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "storahci",
+                               "DisplayName":  "Microsoft Standard SATA AHCI Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "stornvme",
+                               "DisplayName":  "Microsoft Standard NVM Express Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "storqosflt",
+                               "DisplayName":  "Storage QoS Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "swenum",
+                               "DisplayName":  "Software Bus Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Tcpip",
+                               "DisplayName":  "TCP/IP Protocol Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "tcpipreg",
+                               "DisplayName":  "@%SystemRoot%\\System32\\drivers\\tcpipreg.sys,-10110,",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "tdx",
+                               "DisplayName":  "NetIO Legacy TDI Support Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "TPM",
+                               "DisplayName":  "TPM",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UcmCx0101",
+                               "DisplayName":  "USB Connector Manager KMDF Class Extension",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UCPD",
+                               "DisplayName":  "UCPD",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Ucx01000",
+                               "DisplayName":  "USB Host Support Library",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UEFI",
+                               "DisplayName":  "Microsoft UEFI Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "uiomap",
+                               "DisplayName":  "Microsoft UIO Mapper Driver Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "umbus",
+                               "DisplayName":  "UMBus Enumerator Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "UnionFS",
+                               "DisplayName":  "UnionFS",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Usb4DeviceRouter",
+                               "DisplayName":  "USB4 Device Router Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Usb4HostRouter",
+                               "DisplayName":  "USB4 Host Router Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "usbccgp",
+                               "DisplayName":  "Microsoft USB Generic Parent Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "USBHUB3",
+                               "DisplayName":  "SuperSpeed Hub",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "usbser",
+                               "DisplayName":  "Microsoft USB Serial Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "USBSTOR",
+                               "DisplayName":  "USB Mass Storage Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "USBXHCI",
+                               "DisplayName":  "USB xHCI Compliant Host Controller",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "vdrvroot",
+                               "DisplayName":  "Microsoft Virtual Drive Enumerator",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "vhf",
+                               "DisplayName":  "Virtual HID Framework (VHF) Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Vid",
+                               "DisplayName":  "Vid",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volmgr",
+                               "DisplayName":  "Volume Manager Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volmgrx",
+                               "DisplayName":  "Dynamic Volume Manager",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volsnap",
+                               "DisplayName":  "Volume Shadow Copy driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "volume",
+                               "DisplayName":  "Volume driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "vwififlt",
+                               "DisplayName":  "Virtual WiFi Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "wanarp",
+                               "DisplayName":  "Remote Access IP ARP Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "wcifs",
+                               "DisplayName":  "Windows Container Isolation",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Wdf01000",
+                               "DisplayName":  "Kernel Mode Driver Frameworks service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WdFilter",
+                               "DisplayName":  "Microsoft Defender Antivirus Mini-Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WdNisDrv",
+                               "DisplayName":  "Microsoft Defender Antivirus Network Inspection System Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WFPLWFS",
+                               "DisplayName":  "Microsoft Windows Filtering Platform",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Wificx",
+                               "DisplayName":  "Wifi Network Adapter Class Extension",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WindowsTrustedRT",
+                               "DisplayName":  "Windows Trusted Execution Environment Class Extension",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WindowsTrustedRTProxy",
+                               "DisplayName":  "Microsoft Windows Trusted Runtime Secure Service",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WINUSB",
+                               "DisplayName":  "WinUsb Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WmiAcpi",
+                               "DisplayName":  "Microsoft Windows Management Interface for ACPI",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "Wof",
+                               "DisplayName":  "Windows Overlay File System Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WpdUpFltr",
+                               "DisplayName":  "WPD Upper Class Filter Driver",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "wtd",
+                               "DisplayName":  "wtd",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WUDFRd",
+                               "DisplayName":  "Windows Driver Foundation - User-mode Driver Framework Reflector",
+                               "State":  "Running"
+                           },
+                           {
+                               "Name":  "WUDFWpdFs",
+                               "DisplayName":  "WPD File System driver",
+                               "State":  "Running"
+                           }
+                       ],
+    "Metrics":  {
+                    "MemoryUsagePercent":  21.38,
+                    "Timestamp":  "2026-01-27 20:32:10.437",
+                    "MemoryAvailableMB":  75386.04,
+                    "MemoryTotalMB":  95886.02,
+                    "CPUUsagePercent":  2
+                }
+}

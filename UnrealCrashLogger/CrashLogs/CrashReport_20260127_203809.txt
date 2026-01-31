@@ -1,0 +1,109 @@
+﻿==================================================================================================
+CRASH DIAGNOSTICS REPORT
+Generated: 2026-01-27 20:38:09
+==================================================================================================
+
+[ RECENT CRITICAL EVENTS - Last 24 Hours ]
+----------------------------------------------------------------------------------------------------
+[ERROR] 01/27/2026 20:00:38 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 20:00:38 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 20:00:26 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 20:00:26 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 17:52:27 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 17:52:27 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 17:52:15 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 17:52:15 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 16:44:33 - EventLog
+  Message: 
+
+[ERROR] 01/27/2026 16:44:32 - Microsoft-Windows-WER-SystemErrorReporting
+  Message: 
+
+[ERROR] 01/27/2026 16:44:20 - Microsoft-Windows-Kernel-Power
+  Message: 
+
+[ERROR] 01/27/2026 16:44:20 - volmgr
+  Message: 
+
+[ERROR] 01/27/2026 16:36:32 - Microsoft-Windows-WindowsUpdateClient
+  Message: 
+
+[ERROR] 01/27/2026 16:20:07 - Service Control Manager
+  Message: 
+
+[ERROR] 01/27/2026 16:20:07 - Service Control Manager
+  Message: 
+
+[ERROR] 01/27/2026 15:14:56 - Microsoft-Windows-DistributedCOM
+  Message: 
+
+[ERROR] 01/27/2026 15:14:56 - Microsoft-Windows-DistributedCOM
+  Message: 
+
+[ERROR] 01/27/2026 15:14:48 - Microsoft-Windows-DistributedCOM
+  Message: 
+
+[ERROR] 01/27/2026 15:14:48 - Microsoft-Windows-DistributedCOM
+  Message: 
+
+[ERROR] 01/27/2026 15:14:48 - Microsoft-Windows-DistributedCOM
+  Message: 
+
+
+[ SUSPICIOUS DRIVER UPDATES - Last 7 Days ]
+----------------------------------------------------------------------------------------------------
+WARNING: Recently modified drivers are common crash culprits!
+
+No recent driver updates found (good sign!).
+
+
+[ TOP MEMORY-CONSUMING PROCESSES ]
+----------------------------------------------------------------------------------------------------
+Format: Process Name | PID | Memory (MB) | CPU %
+
+dwm                                      | 2448     | 1171.17    | 56.81%
+Code                                     | 10260    | 837.45     | 13.52%
+Code                                     | 5612     | 775.97     | 13.78%
+Code                                     | 30192    | 744.96     | 12.12%
+Code                                     | 35140    | 636.84     | 18.19%
+Slack                                    | 24020    | 517.88     | 37.34%
+Code                                     | 34364    | 486.78     | 11.45%
+Discord                                  | 18548    | 467.64     | 25.2%
+explorer                                 | 8612     | 386.9      | 28.31%
+EpicWebHelper                            | 20044    | 375.83     | 5.58%
+steamwebhelper                           | 21440    | 374.38     | 4.08%
+Code                                     | 35040    | 350.81     | 49.8%
+MsMpEng                                  | 5300     | 345.62     | 58.56%
+Secure System                            | 428      | 334.99     | 0%
+Creative Cloud UI Helper                 | 28596    | 332.48     | 12.55%
+
+[ RUNNING SERVICES ]
+----------------------------------------------------------------------------------------------------
+Total Services Running: 30
+
+
+[ CURRENT SYSTEM METRICS ]
+----------------------------------------------------------------------------------------------------
+Memory Usage: 21.51% (Available: 75260.8 MB / Total: 95886.02 MB)
+CPU Usage: 5%
+Timestamp: 2026-01-27 20:38:10.936
+
+[ ANOMALY LOGS IN CRASHLOGS FOLDER ]
+----------------------------------------------------------------------------------------------------
+No anomalies detected yet.

@@ -1,0 +1,179 @@
+==========================================
+   EXACT BIOS LOCATION FOR EXPO SETTING
+==========================================
+
+Your Motherboard: ASUS ROG Crosshair X870E Hero (AMD Platform)
+Your RAM: Kingston DDR5 with EXPO support
+
+==========================================
+STEP-BY-STEP INSTRUCTIONS
+==========================================
+
+STEP 1: Enter BIOS
+------------------
+1. Restart your computer
+2. Press DELETE key repeatedly during boot
+3. You'll see ASUS BIOS screen
+
+STEP 2: Go to Advanced Mode
+----------------------------
+If you see the "EZ Mode" (simple screen):
+1. Press F7 key to switch to "Advanced Mode"
+
+If you're already in Advanced Mode (detailed screen):
+1. Skip to Step 3
+
+STEP 3: Find EXPO Setting
+--------------------------
+1. Click on "Ai Tweaker" tab (should be first tab on left)
+   
+2. Look for "Ai Overclock Tuner" - it's near the TOP of the page
+   
+3. Click on "Ai Overclock Tuner"
+   
+4. You'll see options like:
+   - Auto (default)
+   - Manual
+   - EXPO I    ← This is currently enabled (causing crashes)
+   - EXPO II
+   - DOCP
+
+STEP 4: DISABLE EXPO (Temporary Fix)
+-------------------------------------
+1. Select "Auto" from the dropdown
+   
+   OR if you want to manually set lower speed:
+   
+   1. Select "Manual"
+   2. Scroll down to "Memory Frequency"
+   3. Set it to: 3200MHz or 3600MHz (much slower but stable)
+
+STEP 5: Save and Exit
+----------------------
+1. Press F10 key
+2. Click "OK" when prompted "Save configuration and reset?"
+3. System will reboot
+
+EXPECTED RESULT: 
+- RAM will run at default JEDEC speed (slower but stable)
+- Crashes should STOP immediately
+- System will be usable
+
+==========================================
+VISUAL REFERENCE
+==========================================
+
+BIOS Screen Layout:
+
++----------------------------------------------------------+
+|  EZ Mode          [Press F7 for Advanced Mode]          |
+|                                                          |
+|  [System Info]     [Memory Info]     [Other Settings]   |
++----------------------------------------------------------+
+
+After pressing F7:
+
++----------------------------------------------------------+
+| ASUS BIOS - Advanced Mode                     [F7: EZ] |
+|----------------------------------------------------------|
+| Tabs at top:                                             |
+| [Ai Tweaker] [Advanced] [Monitor] [Boot] [Tools] [Exit] |
+|----------------------------------------------------------|
+|                                                          |
+|  Ai Overclock Tuner ........... [EXPO I]  ← CLICK HERE  |
+|                                   ▼                      |
+|  Options:                         ├─ Auto               |
+|    - Auto                         ├─ Manual             |
+|    - Manual                       ├─ EXPO I             |
+|    - EXPO I (Current)             ├─ EXPO II            |
+|    - EXPO II                      └─ DOCP               |
+|    - DOCP                                                |
+|                                                          |
+|  Memory Frequency                                        |
+|  DRAM Timing Control                                     |
+|  DRAM Driving Control                                    |
+|  ...                                                     |
++----------------------------------------------------------+
+
+Change "EXPO I" to "Auto" to disable memory overclocking
+
+==========================================
+WHAT THIS DOES
+==========================================
+
+CURRENT STATE (With EXPO I enabled):
+- RAM tries to run at 4800MHz (rated speed)
+- Your system CAN'T HANDLE IT
+- Results in constant crashes
+
+AFTER DISABLING EXPO:
+- RAM runs at JEDEC default (around 4800MHz base or lower)
+- Much more stable
+- Crashes should stop
+
+==========================================
+AFTER YOU DO THIS
+==========================================
+
+1. Use computer normally for a few hours
+2. Monitor for crashes
+3. If stable → Problem confirmed: EXPO incompatibility
+4. Next step: Update BIOS to latest version
+5. After BIOS update: Try enabling EXPO again
+
+==========================================
+IF YOU CAN'T FIND "Ai Tweaker" TAB
+==========================================
+
+Alternative names on some BIOS versions:
+- "Extreme Tweaker"
+- "Overclocking"
+- "OC Tweaker"
+
+If none of these exist:
+- Your BIOS might be in a different mode
+- Try pressing F7 to toggle between EZ/Advanced
+- Or press F9 to reset BIOS to defaults (this will also disable EXPO)
+
+==========================================
+KEYBOARD SHORTCUTS IN BIOS
+==========================================
+
+F1  = Help
+F5  = Previous values
+F7  = Toggle EZ Mode / Advanced Mode
+F9  = Load optimized defaults (DISABLES EXPO)
+F10 = Save and Exit
+ESC = Exit without saving
+
+==========================================
+EMERGENCY: If system won't boot at all
+==========================================
+
+If computer crashes before you can enter BIOS:
+
+1. Power off completely
+2. Find "Clear CMOS" button on back of motherboard
+   OR
+3. Remove power cable
+4. Press and hold power button for 30 seconds
+5. Remove CMOS battery (small coin battery on motherboard)
+6. Wait 5 minutes
+7. Reinstall CMOS battery
+8. Power on - BIOS will be reset (EXPO disabled)
+
+==========================================
+CONTACT INFO IF NEEDED
+==========================================
+
+ASUS Support: 1-888-678-3688
+ASUS Support Page: https://www.asus.com/support/
+ROG Forum: https://rog.asus.com/forum/
+
+Have this ready when you call:
+- Model: ROG Crosshair X870E Hero
+- BIOS Version: 1805
+- RAM: Kingston KF564C32-48 96GB DDR5-4800
+- Issue: System crashes with EXPO enabled
+
+Last Updated: 2026-01-27 21:35:00
